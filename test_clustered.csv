@@ -1,0 +1,679 @@
+date,season,season_label,team,opponent,venue,goals_for,goals_against,shots,shots_on_target,result,shot_accuracy,points,cluster,cluster_name,midx
+2025-08-15,2526,2025-26,Bournemouth,Liverpool,Away,2,4,10,3,L,0.3,0,0,Defansif,0
+2025-08-15,2526,2025-26,Liverpool,Bournemouth,Home,4,2,19,10,W,0.5263,3,1,Agresif,0
+2025-08-16,2526,2025-26,Aston Villa,Newcastle,Home,0,0,3,3,D,1.0,1,0,Defansif,0
+2025-08-16,2526,2025-26,Brighton,Fulham,Home,1,1,10,4,D,0.4,1,0,Defansif,0
+2025-08-16,2526,2025-26,Burnley,Tottenham,Away,0,3,14,4,L,0.2857,0,2,Dengeli,0
+2025-08-16,2526,2025-26,Fulham,Brighton,Away,1,1,7,2,D,0.2857,1,2,Dengeli,0
+2025-08-16,2526,2025-26,Man City,Wolves,Away,4,0,15,4,W,0.2667,3,1,Agresif,0
+2025-08-16,2526,2025-26,Newcastle,Aston Villa,Away,0,0,16,3,D,0.1875,1,2,Dengeli,0
+2025-08-16,2526,2025-26,Sunderland,West Ham,Home,3,0,10,5,W,0.5,3,0,Defansif,0
+2025-08-16,2526,2025-26,Tottenham,Burnley,Home,3,0,16,6,W,0.375,3,1,Agresif,0
+2025-08-16,2526,2025-26,West Ham,Sunderland,Away,0,3,12,4,L,0.3333,0,2,Dengeli,0
+2025-08-16,2526,2025-26,Wolves,Man City,Home,0,4,9,3,L,0.3333,0,2,Dengeli,0
+2025-08-17,2526,2025-26,Arsenal,Man United,Away,1,0,9,3,W,0.3333,3,2,Dengeli,0
+2025-08-17,2526,2025-26,Brentford,Nott'm Forest,Away,1,3,10,3,L,0.3,0,2,Dengeli,0
+2025-08-17,2526,2025-26,Chelsea,Crystal Palace,Home,0,0,19,3,D,0.1579,1,2,Dengeli,0
+2025-08-17,2526,2025-26,Crystal Palace,Chelsea,Away,0,0,12,4,D,0.3333,1,2,Dengeli,0
+2025-08-17,2526,2025-26,Man United,Arsenal,Home,0,1,22,7,L,0.3182,0,1,Agresif,0
+2025-08-17,2526,2025-26,Nott'm Forest,Brentford,Home,3,1,11,5,W,0.4545,3,0,Defansif,0
+2025-08-18,2526,2025-26,Everton,Leeds,Away,0,1,7,1,L,0.1429,0,2,Dengeli,0
+2025-08-18,2526,2025-26,Leeds,Everton,Home,1,0,21,3,W,0.1429,3,2,Dengeli,0
+2025-08-22,2526,2025-26,Chelsea,West Ham,Away,5,1,12,7,W,0.5833,3,1,Agresif,1
+2025-08-22,2526,2025-26,West Ham,Chelsea,Home,1,5,12,4,L,0.3333,0,0,Defansif,1
+2025-08-23,2526,2025-26,Arsenal,Leeds,Home,5,0,18,5,W,0.2778,3,1,Agresif,1
+2025-08-23,2526,2025-26,Aston Villa,Brentford,Away,0,1,17,2,L,0.1176,0,2,Dengeli,1
+2025-08-23,2526,2025-26,Bournemouth,Wolves,Home,1,0,14,4,W,0.2857,3,2,Dengeli,1
+2025-08-23,2526,2025-26,Brentford,Aston Villa,Home,1,0,9,2,W,0.2222,3,2,Dengeli,1
+2025-08-23,2526,2025-26,Burnley,Sunderland,Home,2,0,7,2,W,0.2857,3,2,Dengeli,1
+2025-08-23,2526,2025-26,Leeds,Arsenal,Away,0,5,3,1,L,0.3333,0,2,Dengeli,1
+2025-08-23,2526,2025-26,Man City,Tottenham,Home,0,2,10,4,L,0.4,0,0,Defansif,1
+2025-08-23,2526,2025-26,Sunderland,Burnley,Away,0,2,9,1,L,0.1111,0,2,Dengeli,1
+2025-08-23,2526,2025-26,Tottenham,Man City,Away,2,0,12,5,W,0.4167,3,0,Defansif,1
+2025-08-23,2526,2025-26,Wolves,Bournemouth,Away,0,1,6,1,L,0.1667,0,2,Dengeli,1
+2025-08-24,2526,2025-26,Brighton,Everton,Away,0,2,13,4,L,0.3077,0,2,Dengeli,1
+2025-08-24,2526,2025-26,Crystal Palace,Nott'm Forest,Home,1,1,8,4,D,0.5,1,0,Defansif,1
+2025-08-24,2526,2025-26,Everton,Brighton,Home,2,0,11,3,W,0.2727,3,2,Dengeli,1
+2025-08-24,2526,2025-26,Fulham,Man United,Home,1,1,13,4,D,0.3077,1,2,Dengeli,1
+2025-08-24,2526,2025-26,Man United,Fulham,Away,1,1,10,3,D,0.3,1,2,Dengeli,1
+2025-08-24,2526,2025-26,Nott'm Forest,Crystal Palace,Away,1,1,9,1,D,0.1111,1,2,Dengeli,1
+2025-08-25,2526,2025-26,Liverpool,Newcastle,Away,3,2,5,4,W,0.8,3,0,Defansif,1
+2025-08-25,2526,2025-26,Newcastle,Liverpool,Home,2,3,10,3,L,0.3,0,2,Dengeli,1
+2025-08-30,2526,2025-26,Bournemouth,Tottenham,Away,1,0,20,6,W,0.3,3,1,Agresif,2
+2025-08-30,2526,2025-26,Brentford,Sunderland,Away,1,2,7,4,L,0.5714,0,0,Defansif,2
+2025-08-30,2526,2025-26,Burnley,Man United,Away,2,3,6,3,L,0.5,0,0,Defansif,2
+2025-08-30,2526,2025-26,Chelsea,Fulham,Home,2,0,13,6,W,0.4615,3,1,Agresif,2
+2025-08-30,2526,2025-26,Everton,Wolves,Away,3,2,10,4,W,0.4,3,0,Defansif,2
+2025-08-30,2526,2025-26,Fulham,Chelsea,Away,0,2,11,3,L,0.2727,0,2,Dengeli,2
+2025-08-30,2526,2025-26,Leeds,Newcastle,Home,0,0,10,1,D,0.1,1,2,Dengeli,2
+2025-08-30,2526,2025-26,Man United,Burnley,Home,3,2,26,6,W,0.2308,3,1,Agresif,2
+2025-08-30,2526,2025-26,Newcastle,Leeds,Away,0,0,8,2,D,0.25,1,2,Dengeli,2
+2025-08-30,2526,2025-26,Sunderland,Brentford,Home,2,1,12,3,W,0.25,3,2,Dengeli,2
+2025-08-30,2526,2025-26,Tottenham,Bournemouth,Home,0,1,5,1,L,0.2,0,2,Dengeli,2
+2025-08-30,2526,2025-26,Wolves,Everton,Home,2,3,12,4,L,0.3333,0,0,Defansif,2
+2025-08-31,2526,2025-26,Arsenal,Liverpool,Away,0,1,11,1,L,0.0909,0,2,Dengeli,2
+2025-08-31,2526,2025-26,Aston Villa,Crystal Palace,Home,0,3,13,4,L,0.3077,0,2,Dengeli,2
+2025-08-31,2526,2025-26,Brighton,Man City,Home,2,1,12,7,W,0.5833,3,0,Defansif,2
+2025-08-31,2526,2025-26,Crystal Palace,Aston Villa,Away,3,0,6,4,W,0.6667,3,0,Defansif,2
+2025-08-31,2526,2025-26,Liverpool,Arsenal,Home,1,0,9,3,W,0.3333,3,2,Dengeli,2
+2025-08-31,2526,2025-26,Man City,Brighton,Away,1,2,12,3,L,0.25,0,2,Dengeli,2
+2025-08-31,2526,2025-26,Nott'm Forest,West Ham,Home,0,3,11,3,L,0.2727,0,2,Dengeli,2
+2025-08-31,2526,2025-26,West Ham,Nott'm Forest,Away,3,0,12,8,W,0.6667,3,1,Agresif,2
+2025-09-13,2526,2025-26,Arsenal,Nott'm Forest,Home,3,0,16,5,W,0.3125,3,1,Agresif,3
+2025-09-13,2526,2025-26,Aston Villa,Everton,Away,0,0,7,1,D,0.1429,1,2,Dengeli,3
+2025-09-13,2526,2025-26,Bournemouth,Brighton,Home,2,1,13,5,W,0.3846,3,0,Defansif,3
+2025-09-13,2526,2025-26,Brentford,Chelsea,Home,2,2,7,4,D,0.5714,1,0,Defansif,3
+2025-09-13,2526,2025-26,Brighton,Bournemouth,Away,1,2,6,2,L,0.3333,0,2,Dengeli,3
+2025-09-13,2526,2025-26,Chelsea,Brentford,Away,2,2,16,6,D,0.375,1,1,Agresif,3
+2025-09-13,2526,2025-26,Crystal Palace,Sunderland,Home,0,0,14,6,D,0.4286,1,0,Defansif,3
+2025-09-13,2526,2025-26,Everton,Aston Villa,Home,0,0,20,2,D,0.1,1,2,Dengeli,3
+2025-09-13,2526,2025-26,Fulham,Leeds,Home,1,0,5,3,W,0.6,3,0,Defansif,3
+2025-09-13,2526,2025-26,Leeds,Fulham,Away,0,1,10,3,L,0.3,0,2,Dengeli,3
+2025-09-13,2526,2025-26,Newcastle,Wolves,Home,1,0,16,4,W,0.25,3,2,Dengeli,3
+2025-09-13,2526,2025-26,Nott'm Forest,Arsenal,Away,0,3,5,1,L,0.2,0,2,Dengeli,3
+2025-09-13,2526,2025-26,Sunderland,Crystal Palace,Away,0,0,6,0,D,0.0,1,2,Dengeli,3
+2025-09-13,2526,2025-26,Tottenham,West Ham,Away,3,0,14,5,W,0.3571,3,1,Agresif,3
+2025-09-13,2526,2025-26,West Ham,Tottenham,Home,0,3,7,4,L,0.5714,0,0,Defansif,3
+2025-09-13,2526,2025-26,Wolves,Newcastle,Away,0,1,8,3,L,0.375,0,2,Dengeli,3
+2025-09-14,2526,2025-26,Burnley,Liverpool,Home,0,1,3,0,L,0.0,0,2,Dengeli,3
+2025-09-14,2526,2025-26,Liverpool,Burnley,Away,1,0,27,4,W,0.1481,3,1,Agresif,3
+2025-09-14,2526,2025-26,Man City,Man United,Home,3,0,13,6,W,0.4615,3,1,Agresif,3
+2025-09-14,2526,2025-26,Man United,Man City,Away,0,3,12,2,L,0.1667,0,2,Dengeli,3
+2025-09-20,2526,2025-26,Brentford,Fulham,Away,1,3,8,3,L,0.375,0,0,Defansif,4
+2025-09-20,2526,2025-26,Brighton,Tottenham,Home,2,2,12,4,D,0.3333,1,0,Defansif,4
+2025-09-20,2526,2025-26,Burnley,Nott'm Forest,Home,1,1,12,5,D,0.4167,1,0,Defansif,4
+2025-09-20,2526,2025-26,Chelsea,Man United,Away,1,2,5,1,L,0.2,0,2,Dengeli,4
+2025-09-20,2526,2025-26,Crystal Palace,West Ham,Away,2,1,18,3,W,0.1667,3,2,Dengeli,4
+2025-09-20,2526,2025-26,Everton,Liverpool,Away,1,2,9,2,L,0.2222,0,2,Dengeli,4
+2025-09-20,2526,2025-26,Fulham,Brentford,Home,3,1,14,3,W,0.2143,3,2,Dengeli,4
+2025-09-20,2526,2025-26,Leeds,Wolves,Away,3,1,6,4,W,0.6667,3,0,Defansif,4
+2025-09-20,2526,2025-26,Liverpool,Everton,Home,2,1,11,3,W,0.2727,3,2,Dengeli,4
+2025-09-20,2526,2025-26,Man United,Chelsea,Home,2,1,11,4,W,0.3636,3,0,Defansif,4
+2025-09-20,2526,2025-26,Nott'm Forest,Burnley,Away,1,1,17,8,D,0.4706,1,1,Agresif,4
+2025-09-20,2526,2025-26,Tottenham,Brighton,Away,2,2,11,3,D,0.2727,1,2,Dengeli,4
+2025-09-20,2526,2025-26,West Ham,Crystal Palace,Home,1,2,8,3,L,0.375,0,0,Defansif,4
+2025-09-20,2526,2025-26,Wolves,Leeds,Home,1,3,16,6,L,0.375,0,0,Defansif,4
+2025-09-21,2526,2025-26,Arsenal,Man City,Home,1,1,12,3,D,0.25,1,2,Dengeli,4
+2025-09-21,2526,2025-26,Aston Villa,Sunderland,Away,1,1,12,2,D,0.1667,1,2,Dengeli,4
+2025-09-21,2526,2025-26,Bournemouth,Newcastle,Home,0,0,11,2,D,0.1818,1,2,Dengeli,4
+2025-09-21,2526,2025-26,Man City,Arsenal,Away,1,1,5,3,D,0.6,1,0,Defansif,4
+2025-09-21,2526,2025-26,Newcastle,Bournemouth,Away,0,0,4,1,D,0.25,1,2,Dengeli,4
+2025-09-21,2526,2025-26,Sunderland,Aston Villa,Home,1,1,14,4,D,0.2857,1,2,Dengeli,4
+2025-09-27,2526,2025-26,Bournemouth,Leeds,Away,2,2,12,5,D,0.4167,1,0,Defansif,5
+2025-09-27,2526,2025-26,Brentford,Man United,Home,3,1,10,8,W,0.8,3,0,Defansif,5
+2025-09-27,2526,2025-26,Brighton,Chelsea,Away,3,1,12,3,W,0.25,3,2,Dengeli,5
+2025-09-27,2526,2025-26,Burnley,Man City,Away,1,5,9,2,L,0.2222,0,2,Dengeli,5
+2025-09-27,2526,2025-26,Chelsea,Brighton,Home,1,3,13,3,L,0.2308,0,2,Dengeli,5
+2025-09-27,2526,2025-26,Crystal Palace,Liverpool,Home,2,1,16,7,W,0.4375,3,1,Agresif,5
+2025-09-27,2526,2025-26,Leeds,Bournemouth,Home,2,2,19,8,D,0.4211,1,1,Agresif,5
+2025-09-27,2526,2025-26,Liverpool,Crystal Palace,Away,1,2,20,4,L,0.2,0,2,Dengeli,5
+2025-09-27,2526,2025-26,Man City,Burnley,Home,5,1,21,8,W,0.381,3,1,Agresif,5
+2025-09-27,2526,2025-26,Man United,Brentford,Away,1,3,14,6,L,0.4286,0,0,Defansif,5
+2025-09-27,2526,2025-26,Nott'm Forest,Sunderland,Home,0,1,22,6,L,0.2727,0,1,Agresif,5
+2025-09-27,2526,2025-26,Sunderland,Nott'm Forest,Away,1,0,11,3,W,0.2727,3,2,Dengeli,5
+2025-09-27,2526,2025-26,Tottenham,Wolves,Home,1,1,10,3,D,0.3,1,2,Dengeli,5
+2025-09-27,2526,2025-26,Wolves,Tottenham,Away,1,1,9,3,D,0.3333,1,2,Dengeli,5
+2025-09-28,2526,2025-26,Arsenal,Newcastle,Away,2,1,20,7,W,0.35,3,1,Agresif,5
+2025-09-28,2526,2025-26,Aston Villa,Fulham,Home,3,1,9,4,W,0.4444,3,0,Defansif,5
+2025-09-28,2526,2025-26,Fulham,Aston Villa,Away,1,3,11,4,L,0.3636,0,0,Defansif,5
+2025-09-28,2526,2025-26,Newcastle,Arsenal,Home,1,2,8,3,L,0.375,0,0,Defansif,5
+2025-09-29,2526,2025-26,Everton,West Ham,Home,1,1,12,6,D,0.5,1,0,Defansif,5
+2025-09-29,2526,2025-26,West Ham,Everton,Away,1,1,14,3,D,0.2143,1,2,Dengeli,5
+2025-10-03,2526,2025-26,Bournemouth,Fulham,Home,3,1,11,6,W,0.5455,3,0,Defansif,6
+2025-10-03,2526,2025-26,Fulham,Bournemouth,Away,1,3,12,4,L,0.3333,0,0,Defansif,6
+2025-10-04,2526,2025-26,Arsenal,West Ham,Home,2,0,21,5,W,0.2381,3,1,Agresif,6
+2025-10-04,2526,2025-26,Chelsea,Liverpool,Home,2,1,12,6,W,0.5,3,0,Defansif,6
+2025-10-04,2526,2025-26,Leeds,Tottenham,Home,1,2,16,4,L,0.25,0,2,Dengeli,6
+2025-10-04,2526,2025-26,Liverpool,Chelsea,Away,1,2,12,2,L,0.1667,0,2,Dengeli,6
+2025-10-04,2526,2025-26,Man United,Sunderland,Home,2,0,15,6,W,0.4,3,1,Agresif,6
+2025-10-04,2526,2025-26,Sunderland,Man United,Away,0,2,8,3,L,0.375,0,2,Dengeli,6
+2025-10-04,2526,2025-26,Tottenham,Leeds,Away,2,1,9,3,W,0.3333,3,0,Defansif,6
+2025-10-04,2526,2025-26,West Ham,Arsenal,Away,0,2,4,0,L,0.0,0,2,Dengeli,6
+2025-10-05,2526,2025-26,Aston Villa,Burnley,Home,2,1,15,7,W,0.4667,3,1,Agresif,6
+2025-10-05,2526,2025-26,Brentford,Man City,Home,0,1,6,1,L,0.1667,0,2,Dengeli,6
+2025-10-05,2526,2025-26,Brighton,Wolves,Away,1,1,17,6,D,0.3529,1,1,Agresif,6
+2025-10-05,2526,2025-26,Burnley,Aston Villa,Away,1,2,5,2,L,0.4,0,0,Defansif,6
+2025-10-05,2526,2025-26,Crystal Palace,Everton,Away,1,2,15,8,L,0.5333,0,0,Defansif,6
+2025-10-05,2526,2025-26,Everton,Crystal Palace,Home,2,1,14,7,W,0.5,3,1,Agresif,6
+2025-10-05,2526,2025-26,Man City,Brentford,Away,1,0,10,4,W,0.4,3,0,Defansif,6
+2025-10-05,2526,2025-26,Newcastle,Nott'm Forest,Home,2,0,18,9,W,0.5,3,1,Agresif,6
+2025-10-05,2526,2025-26,Nott'm Forest,Newcastle,Away,0,2,5,4,L,0.8,0,0,Defansif,6
+2025-10-05,2526,2025-26,Wolves,Brighton,Home,1,1,6,3,D,0.5,1,0,Defansif,6
+2025-10-18,2526,2025-26,Arsenal,Fulham,Away,1,0,16,5,W,0.3125,3,1,Agresif,7
+2025-10-18,2526,2025-26,Bournemouth,Crystal Palace,Away,3,3,8,5,D,0.625,1,0,Defansif,7
+2025-10-18,2526,2025-26,Brighton,Newcastle,Home,2,1,13,5,W,0.3846,3,0,Defansif,7
+2025-10-18,2526,2025-26,Burnley,Leeds,Home,2,0,4,3,W,0.75,3,0,Defansif,7
+2025-10-18,2526,2025-26,Chelsea,Nott'm Forest,Away,3,0,17,6,W,0.3529,3,1,Agresif,7
+2025-10-18,2526,2025-26,Crystal Palace,Bournemouth,Home,3,3,20,7,D,0.35,1,1,Agresif,7
+2025-10-18,2526,2025-26,Everton,Man City,Away,0,2,5,1,L,0.2,0,2,Dengeli,7
+2025-10-18,2526,2025-26,Fulham,Arsenal,Home,0,1,9,0,L,0.0,0,2,Dengeli,7
+2025-10-18,2526,2025-26,Leeds,Burnley,Away,0,2,19,4,L,0.2105,0,2,Dengeli,7
+2025-10-18,2526,2025-26,Man City,Everton,Home,2,0,19,7,W,0.3684,3,1,Agresif,7
+2025-10-18,2526,2025-26,Newcastle,Brighton,Away,1,2,16,3,L,0.1875,0,2,Dengeli,7
+2025-10-18,2526,2025-26,Nott'm Forest,Chelsea,Home,0,3,12,2,L,0.1667,0,2,Dengeli,7
+2025-10-18,2526,2025-26,Sunderland,Wolves,Home,2,0,8,2,W,0.25,3,2,Dengeli,7
+2025-10-18,2526,2025-26,Wolves,Sunderland,Away,0,2,16,3,L,0.1875,0,2,Dengeli,7
+2025-10-19,2526,2025-26,Aston Villa,Tottenham,Away,2,1,8,2,W,0.25,3,2,Dengeli,7
+2025-10-19,2526,2025-26,Liverpool,Man United,Home,1,2,19,6,L,0.3158,0,1,Agresif,7
+2025-10-19,2526,2025-26,Man United,Liverpool,Away,2,1,12,4,W,0.3333,3,0,Defansif,7
+2025-10-19,2526,2025-26,Tottenham,Aston Villa,Home,1,2,9,3,L,0.3333,0,2,Dengeli,7
+2025-10-20,2526,2025-26,Brentford,West Ham,Away,2,0,22,7,W,0.3182,3,1,Agresif,7
+2025-10-20,2526,2025-26,West Ham,Brentford,Home,0,2,7,1,L,0.1429,0,2,Dengeli,7
+2025-10-24,2526,2025-26,Leeds,West Ham,Home,2,1,13,5,W,0.3846,3,0,Defansif,8
+2025-10-24,2526,2025-26,West Ham,Leeds,Away,1,2,9,3,L,0.3333,0,2,Dengeli,8
+2025-10-25,2526,2025-26,Brentford,Liverpool,Home,3,2,17,8,W,0.4706,3,1,Agresif,8
+2025-10-25,2526,2025-26,Brighton,Man United,Away,2,4,17,5,L,0.2941,0,0,Defansif,8
+2025-10-25,2526,2025-26,Chelsea,Sunderland,Home,1,2,16,7,L,0.4375,0,1,Agresif,8
+2025-10-25,2526,2025-26,Fulham,Newcastle,Away,1,2,12,5,L,0.4167,0,0,Defansif,8
+2025-10-25,2526,2025-26,Liverpool,Brentford,Away,2,3,18,5,L,0.2778,0,1,Agresif,8
+2025-10-25,2526,2025-26,Man United,Brighton,Home,4,2,13,9,W,0.6923,3,1,Agresif,8
+2025-10-25,2526,2025-26,Newcastle,Fulham,Home,2,1,18,7,W,0.3889,3,1,Agresif,8
+2025-10-25,2526,2025-26,Sunderland,Chelsea,Away,2,1,10,4,W,0.4,3,0,Defansif,8
+2025-10-26,2526,2025-26,Arsenal,Crystal Palace,Home,1,0,10,3,W,0.3,3,2,Dengeli,8
+2025-10-26,2526,2025-26,Aston Villa,Man City,Home,1,0,9,3,W,0.3333,3,2,Dengeli,8
+2025-10-26,2526,2025-26,Bournemouth,Nott'm Forest,Home,2,0,13,5,W,0.3846,3,1,Agresif,8
+2025-10-26,2526,2025-26,Burnley,Wolves,Away,3,2,11,7,W,0.6364,3,0,Defansif,8
+2025-10-26,2526,2025-26,Crystal Palace,Arsenal,Away,0,1,7,1,L,0.1429,0,2,Dengeli,8
+2025-10-26,2526,2025-26,Everton,Tottenham,Home,0,3,12,2,L,0.1667,0,2,Dengeli,8
+2025-10-26,2526,2025-26,Man City,Aston Villa,Away,0,1,18,4,L,0.2222,0,2,Dengeli,8
+2025-10-26,2526,2025-26,Nott'm Forest,Bournemouth,Away,0,2,8,4,L,0.5,0,0,Defansif,8
+2025-10-26,2526,2025-26,Tottenham,Everton,Away,3,0,7,4,W,0.5714,3,0,Defansif,8
+2025-10-26,2526,2025-26,Wolves,Burnley,Home,2,3,15,7,L,0.4667,0,0,Defansif,8
+2025-11-01,2526,2025-26,Arsenal,Burnley,Away,2,0,12,8,W,0.6667,3,1,Agresif,9
+2025-11-01,2526,2025-26,Aston Villa,Liverpool,Away,0,2,10,3,L,0.3,0,2,Dengeli,9
+2025-11-01,2526,2025-26,Brentford,Crystal Palace,Away,0,2,6,2,L,0.3333,0,2,Dengeli,9
+2025-11-01,2526,2025-26,Brighton,Leeds,Home,3,0,14,7,W,0.5,3,1,Agresif,9
+2025-11-01,2526,2025-26,Burnley,Arsenal,Home,0,2,3,0,L,0.0,0,2,Dengeli,9
+2025-11-01,2526,2025-26,Chelsea,Tottenham,Away,1,0,15,9,W,0.6,3,1,Agresif,9
+2025-11-01,2526,2025-26,Crystal Palace,Brentford,Home,2,0,9,2,W,0.2222,3,2,Dengeli,9
+2025-11-01,2526,2025-26,Fulham,Wolves,Home,3,0,19,6,W,0.3158,3,1,Agresif,9
+2025-11-01,2526,2025-26,Leeds,Brighton,Away,0,3,5,2,L,0.4,0,0,Defansif,9
+2025-11-01,2526,2025-26,Liverpool,Aston Villa,Home,2,0,16,4,W,0.25,3,1,Agresif,9
+2025-11-01,2526,2025-26,Man United,Nott'm Forest,Away,2,2,18,7,D,0.3889,1,1,Agresif,9
+2025-11-01,2526,2025-26,Nott'm Forest,Man United,Home,2,2,17,3,D,0.1765,1,2,Dengeli,9
+2025-11-01,2526,2025-26,Tottenham,Chelsea,Home,0,1,3,1,L,0.3333,0,2,Dengeli,9
+2025-11-01,2526,2025-26,Wolves,Fulham,Away,0,3,5,2,L,0.4,0,0,Defansif,9
+2025-11-02,2526,2025-26,Bournemouth,Man City,Away,1,3,8,5,L,0.625,0,0,Defansif,9
+2025-11-02,2526,2025-26,Man City,Bournemouth,Home,3,1,15,8,W,0.5333,3,1,Agresif,9
+2025-11-02,2526,2025-26,Newcastle,West Ham,Away,1,3,12,4,L,0.3333,0,0,Defansif,9
+2025-11-02,2526,2025-26,West Ham,Newcastle,Home,3,1,15,9,W,0.6,3,1,Agresif,9
+2025-11-03,2526,2025-26,Everton,Sunderland,Away,1,1,8,2,D,0.25,1,2,Dengeli,9
+2025-11-03,2526,2025-26,Sunderland,Everton,Home,1,1,17,3,D,0.1765,1,2,Dengeli,9
+2025-11-08,2526,2025-26,Arsenal,Sunderland,Away,2,2,17,7,D,0.4118,1,1,Agresif,10
+2025-11-08,2526,2025-26,Burnley,West Ham,Away,2,3,16,7,L,0.4375,0,1,Agresif,10
+2025-11-08,2526,2025-26,Chelsea,Wolves,Home,3,0,20,8,W,0.4,3,1,Agresif,10
+2025-11-08,2526,2025-26,Everton,Fulham,Home,2,0,14,5,W,0.3571,3,1,Agresif,10
+2025-11-08,2526,2025-26,Fulham,Everton,Away,0,2,8,4,L,0.5,0,0,Defansif,10
+2025-11-08,2526,2025-26,Man United,Tottenham,Away,2,2,5,2,D,0.4,1,0,Defansif,10
+2025-11-08,2526,2025-26,Sunderland,Arsenal,Home,2,2,6,2,D,0.3333,1,0,Defansif,10
+2025-11-08,2526,2025-26,Tottenham,Man United,Home,2,2,10,4,D,0.4,1,0,Defansif,10
+2025-11-08,2526,2025-26,West Ham,Burnley,Home,3,2,15,6,W,0.4,3,1,Agresif,10
+2025-11-08,2526,2025-26,Wolves,Chelsea,Away,0,3,3,0,L,0.0,0,2,Dengeli,10
+2025-11-09,2526,2025-26,Aston Villa,Bournemouth,Home,4,0,16,8,W,0.5,3,1,Agresif,10
+2025-11-09,2526,2025-26,Bournemouth,Aston Villa,Away,0,4,13,4,L,0.3077,0,2,Dengeli,10
+2025-11-09,2526,2025-26,Brentford,Newcastle,Home,3,1,15,7,W,0.4667,3,1,Agresif,10
+2025-11-09,2526,2025-26,Brighton,Crystal Palace,Away,0,0,7,3,D,0.4286,1,0,Defansif,10
+2025-11-09,2526,2025-26,Crystal Palace,Brighton,Home,0,0,10,2,D,0.2,1,2,Dengeli,10
+2025-11-09,2526,2025-26,Leeds,Nott'm Forest,Away,1,3,10,3,L,0.3,0,2,Dengeli,10
+2025-11-09,2526,2025-26,Liverpool,Man City,Away,0,3,7,1,L,0.1429,0,2,Dengeli,10
+2025-11-09,2526,2025-26,Man City,Liverpool,Home,3,0,14,6,W,0.4286,3,1,Agresif,10
+2025-11-09,2526,2025-26,Newcastle,Brentford,Away,1,3,5,1,L,0.2,0,2,Dengeli,10
+2025-11-09,2526,2025-26,Nott'm Forest,Leeds,Home,3,1,14,6,W,0.4286,3,1,Agresif,10
+2025-11-22,2526,2025-26,Bournemouth,West Ham,Home,2,2,28,10,D,0.3571,1,1,Agresif,11
+2025-11-22,2526,2025-26,Brentford,Brighton,Away,1,2,10,4,L,0.4,0,0,Defansif,11
+2025-11-22,2526,2025-26,Brighton,Brentford,Home,2,1,14,5,W,0.3571,3,1,Agresif,11
+2025-11-22,2526,2025-26,Burnley,Chelsea,Home,0,2,8,2,L,0.25,0,2,Dengeli,11
+2025-11-22,2526,2025-26,Chelsea,Burnley,Away,2,0,15,5,W,0.3333,3,1,Agresif,11
+2025-11-22,2526,2025-26,Crystal Palace,Wolves,Away,2,0,10,4,W,0.4,3,0,Defansif,11
+2025-11-22,2526,2025-26,Fulham,Sunderland,Home,1,0,24,6,W,0.25,3,1,Agresif,11
+2025-11-22,2526,2025-26,Liverpool,Nott'm Forest,Home,0,3,21,4,L,0.1905,0,2,Dengeli,11
+2025-11-22,2526,2025-26,Man City,Newcastle,Away,1,2,17,4,L,0.2353,0,2,Dengeli,11
+2025-11-22,2526,2025-26,Newcastle,Man City,Home,2,1,9,5,W,0.5556,3,0,Defansif,11
+2025-11-22,2526,2025-26,Nott'm Forest,Liverpool,Away,3,0,15,7,W,0.4667,3,1,Agresif,11
+2025-11-22,2526,2025-26,Sunderland,Fulham,Away,0,1,4,2,L,0.5,0,0,Defansif,11
+2025-11-22,2526,2025-26,West Ham,Bournemouth,Away,2,2,5,2,D,0.4,1,0,Defansif,11
+2025-11-22,2526,2025-26,Wolves,Crystal Palace,Home,0,2,8,1,L,0.125,0,2,Dengeli,11
+2025-11-23,2526,2025-26,Arsenal,Tottenham,Home,4,1,17,8,W,0.4706,3,1,Agresif,11
+2025-11-23,2526,2025-26,Aston Villa,Leeds,Away,2,1,14,3,W,0.2143,3,2,Dengeli,11
+2025-11-23,2526,2025-26,Leeds,Aston Villa,Home,1,2,14,5,L,0.3571,0,0,Defansif,11
+2025-11-23,2526,2025-26,Tottenham,Arsenal,Away,1,4,3,2,L,0.6667,0,0,Defansif,11
+2025-11-24,2526,2025-26,Everton,Man United,Away,1,0,3,1,W,0.3333,3,2,Dengeli,11
+2025-11-24,2526,2025-26,Man United,Everton,Home,0,1,25,6,L,0.24,0,1,Agresif,11
+2025-11-29,2526,2025-26,Bournemouth,Sunderland,Away,2,3,18,6,L,0.3333,0,1,Agresif,12
+2025-11-29,2526,2025-26,Brentford,Burnley,Home,3,1,14,4,W,0.2857,3,1,Agresif,12
+2025-11-29,2526,2025-26,Burnley,Brentford,Away,1,3,6,2,L,0.3333,0,2,Dengeli,12
+2025-11-29,2526,2025-26,Everton,Newcastle,Home,1,4,10,2,L,0.2,0,2,Dengeli,12
+2025-11-29,2526,2025-26,Fulham,Tottenham,Away,2,1,7,3,W,0.4286,3,0,Defansif,12
+2025-11-29,2526,2025-26,Leeds,Man City,Away,2,3,9,4,L,0.4444,0,0,Defansif,12
+2025-11-29,2526,2025-26,Man City,Leeds,Home,3,2,18,9,W,0.5,3,1,Agresif,12
+2025-11-29,2526,2025-26,Newcastle,Everton,Away,4,1,13,8,W,0.6154,3,1,Agresif,12
+2025-11-29,2526,2025-26,Sunderland,Bournemouth,Home,3,2,12,6,W,0.5,3,0,Defansif,12
+2025-11-29,2526,2025-26,Tottenham,Fulham,Home,1,2,14,2,L,0.1429,0,2,Dengeli,12
+2025-11-30,2526,2025-26,Arsenal,Chelsea,Away,1,1,8,4,D,0.5,1,0,Defansif,12
+2025-11-30,2526,2025-26,Aston Villa,Wolves,Home,1,0,16,6,W,0.375,3,1,Agresif,12
+2025-11-30,2526,2025-26,Brighton,Nott'm Forest,Away,2,0,17,6,W,0.3529,3,1,Agresif,12
+2025-11-30,2526,2025-26,Chelsea,Arsenal,Home,1,1,11,4,D,0.3636,1,0,Defansif,12
+2025-11-30,2526,2025-26,Crystal Palace,Man United,Home,1,2,14,3,L,0.2143,0,2,Dengeli,12
+2025-11-30,2526,2025-26,Liverpool,West Ham,Away,2,0,9,5,W,0.5556,3,0,Defansif,12
+2025-11-30,2526,2025-26,Man United,Crystal Palace,Away,2,1,14,6,W,0.4286,3,1,Agresif,12
+2025-11-30,2526,2025-26,Nott'm Forest,Brighton,Home,0,2,19,3,L,0.1579,0,2,Dengeli,12
+2025-11-30,2526,2025-26,West Ham,Liverpool,Home,0,2,7,0,L,0.0,0,2,Dengeli,12
+2025-11-30,2526,2025-26,Wolves,Aston Villa,Away,0,1,9,4,L,0.4444,0,0,Defansif,12
+2025-12-02,2526,2025-26,Bournemouth,Everton,Home,0,1,5,2,L,0.4,0,2,Dengeli,13
+2025-12-02,2526,2025-26,Everton,Bournemouth,Away,1,0,13,3,W,0.2308,3,2,Dengeli,13
+2025-12-02,2526,2025-26,Fulham,Man City,Home,4,5,12,6,L,0.5,0,0,Defansif,13
+2025-12-02,2526,2025-26,Man City,Fulham,Away,5,4,11,4,W,0.3636,3,0,Defansif,13
+2025-12-02,2526,2025-26,Newcastle,Tottenham,Home,2,2,19,7,D,0.3684,1,1,Agresif,13
+2025-12-02,2526,2025-26,Tottenham,Newcastle,Away,2,2,8,2,D,0.25,1,2,Dengeli,13
+2025-12-03,2526,2025-26,Arsenal,Brentford,Home,2,0,15,7,W,0.4667,3,1,Agresif,13
+2025-12-03,2526,2025-26,Aston Villa,Brighton,Away,4,3,14,10,W,0.7143,3,1,Agresif,13
+2025-12-03,2526,2025-26,Brentford,Arsenal,Away,0,2,6,1,L,0.1667,0,2,Dengeli,13
+2025-12-03,2526,2025-26,Brighton,Aston Villa,Home,3,4,16,7,L,0.4375,0,1,Agresif,13
+2025-12-03,2526,2025-26,Burnley,Crystal Palace,Home,0,1,11,4,L,0.3636,0,2,Dengeli,13
+2025-12-03,2526,2025-26,Chelsea,Leeds,Away,1,3,14,2,L,0.1429,0,2,Dengeli,13
+2025-12-03,2526,2025-26,Crystal Palace,Burnley,Away,1,0,3,3,W,1.0,3,0,Defansif,13
+2025-12-03,2526,2025-26,Leeds,Chelsea,Home,3,1,17,5,W,0.2941,3,1,Agresif,13
+2025-12-03,2526,2025-26,Liverpool,Sunderland,Home,1,1,23,4,D,0.1739,1,2,Dengeli,13
+2025-12-03,2526,2025-26,Nott'm Forest,Wolves,Away,1,0,10,3,W,0.3,3,2,Dengeli,13
+2025-12-03,2526,2025-26,Sunderland,Liverpool,Away,1,1,9,6,D,0.6667,1,0,Defansif,13
+2025-12-03,2526,2025-26,Wolves,Nott'm Forest,Home,0,1,5,1,L,0.2,0,2,Dengeli,13
+2025-12-04,2526,2025-26,Man United,West Ham,Home,1,1,17,4,D,0.2353,1,2,Dengeli,13
+2025-12-04,2526,2025-26,West Ham,Man United,Away,1,1,11,3,D,0.2727,1,2,Dengeli,13
+2025-12-06,2526,2025-26,Arsenal,Aston Villa,Away,1,2,15,9,L,0.6,0,1,Agresif,14
+2025-12-06,2526,2025-26,Aston Villa,Arsenal,Home,2,1,15,6,W,0.4,3,1,Agresif,14
+2025-12-06,2526,2025-26,Bournemouth,Chelsea,Home,0,0,13,5,D,0.3846,1,2,Dengeli,14
+2025-12-06,2526,2025-26,Brentford,Tottenham,Away,0,2,4,1,L,0.25,0,2,Dengeli,14
+2025-12-06,2526,2025-26,Burnley,Newcastle,Away,1,2,9,3,L,0.3333,0,2,Dengeli,14
+2025-12-06,2526,2025-26,Chelsea,Bournemouth,Away,0,0,11,4,D,0.3636,1,2,Dengeli,14
+2025-12-06,2526,2025-26,Everton,Nott'm Forest,Home,3,0,11,5,W,0.4545,3,1,Agresif,14
+2025-12-06,2526,2025-26,Leeds,Liverpool,Home,3,3,12,5,D,0.4167,1,0,Defansif,14
+2025-12-06,2526,2025-26,Liverpool,Leeds,Away,3,3,16,7,D,0.4375,1,1,Agresif,14
+2025-12-06,2526,2025-26,Man City,Sunderland,Home,3,0,18,6,W,0.3333,3,1,Agresif,14
+2025-12-06,2526,2025-26,Newcastle,Burnley,Home,2,1,17,7,W,0.4118,3,1,Agresif,14
+2025-12-06,2526,2025-26,Nott'm Forest,Everton,Away,0,3,7,3,L,0.4286,0,0,Defansif,14
+2025-12-06,2526,2025-26,Sunderland,Man City,Away,0,3,8,1,L,0.125,0,2,Dengeli,14
+2025-12-06,2526,2025-26,Tottenham,Brentford,Home,2,0,15,7,W,0.4667,3,1,Agresif,14
+2025-12-07,2526,2025-26,Brighton,West Ham,Home,1,1,22,4,D,0.1818,1,2,Dengeli,14
+2025-12-07,2526,2025-26,Crystal Palace,Fulham,Away,2,1,11,5,W,0.4545,3,0,Defansif,14
+2025-12-07,2526,2025-26,Fulham,Crystal Palace,Home,1,2,12,4,L,0.3333,0,2,Dengeli,14
+2025-12-07,2526,2025-26,West Ham,Brighton,Away,1,1,14,5,D,0.3571,1,0,Defansif,14
+2025-12-08,2526,2025-26,Man United,Wolves,Away,4,1,27,10,W,0.3704,3,1,Agresif,14
+2025-12-08,2526,2025-26,Wolves,Man United,Home,1,4,8,2,L,0.25,0,2,Dengeli,14
+2025-12-13,2526,2025-26,Arsenal,Wolves,Home,2,1,16,2,W,0.125,3,2,Dengeli,15
+2025-12-13,2526,2025-26,Brighton,Liverpool,Away,0,2,14,1,L,0.0714,0,2,Dengeli,15
+2025-12-13,2526,2025-26,Burnley,Fulham,Home,2,3,16,8,L,0.5,0,1,Agresif,15
+2025-12-13,2526,2025-26,Chelsea,Everton,Home,2,0,17,5,W,0.2941,3,1,Agresif,15
+2025-12-13,2526,2025-26,Everton,Chelsea,Away,0,2,11,2,L,0.1818,0,2,Dengeli,15
+2025-12-13,2526,2025-26,Fulham,Burnley,Away,3,2,6,4,W,0.6667,3,0,Defansif,15
+2025-12-13,2526,2025-26,Liverpool,Brighton,Home,2,0,18,4,W,0.2222,3,1,Agresif,15
+2025-12-13,2526,2025-26,Wolves,Arsenal,Away,1,2,3,2,L,0.6667,0,0,Defansif,15
+2025-12-14,2526,2025-26,Aston Villa,West Ham,Away,3,2,7,4,W,0.5714,3,0,Defansif,15
+2025-12-14,2526,2025-26,Brentford,Leeds,Home,1,1,7,2,D,0.2857,1,2,Dengeli,15
+2025-12-14,2526,2025-26,Crystal Palace,Man City,Home,0,3,16,4,L,0.25,0,2,Dengeli,15
+2025-12-14,2526,2025-26,Leeds,Brentford,Away,1,1,18,4,D,0.2222,1,2,Dengeli,15
+2025-12-14,2526,2025-26,Man City,Crystal Palace,Away,3,0,7,6,W,0.8571,3,0,Defansif,15
+2025-12-14,2526,2025-26,Newcastle,Sunderland,Away,0,1,6,2,L,0.3333,0,2,Dengeli,15
+2025-12-14,2526,2025-26,Nott'm Forest,Tottenham,Home,3,0,15,6,W,0.4,3,1,Agresif,15
+2025-12-14,2526,2025-26,Sunderland,Newcastle,Home,1,0,5,1,W,0.2,3,2,Dengeli,15
+2025-12-14,2526,2025-26,Tottenham,Nott'm Forest,Away,0,3,6,1,L,0.1667,0,2,Dengeli,15
+2025-12-14,2526,2025-26,West Ham,Aston Villa,Home,2,3,10,3,L,0.3,0,2,Dengeli,15
+2025-12-15,2526,2025-26,Bournemouth,Man United,Away,4,4,14,9,D,0.6429,1,1,Agresif,15
+2025-12-15,2526,2025-26,Man United,Bournemouth,Home,4,4,25,9,D,0.36,1,1,Agresif,15
+2025-12-20,2526,2025-26,Arsenal,Everton,Away,1,0,13,2,W,0.1538,3,2,Dengeli,16
+2025-12-20,2526,2025-26,Bournemouth,Burnley,Home,1,1,16,1,D,0.0625,1,2,Dengeli,16
+2025-12-20,2526,2025-26,Brentford,Wolves,Away,2,0,7,6,W,0.8571,3,0,Defansif,16
+2025-12-20,2526,2025-26,Brighton,Sunderland,Home,0,0,16,4,D,0.25,1,2,Dengeli,16
+2025-12-20,2526,2025-26,Burnley,Bournemouth,Away,1,1,4,1,D,0.25,1,2,Dengeli,16
+2025-12-20,2526,2025-26,Chelsea,Newcastle,Away,2,2,13,4,D,0.3077,1,0,Defansif,16
+2025-12-20,2526,2025-26,Crystal Palace,Leeds,Away,1,4,9,3,L,0.3333,0,0,Defansif,16
+2025-12-20,2526,2025-26,Everton,Arsenal,Home,0,1,5,1,L,0.2,0,2,Dengeli,16
+2025-12-20,2526,2025-26,Leeds,Crystal Palace,Home,4,1,20,8,W,0.4,3,1,Agresif,16
+2025-12-20,2526,2025-26,Liverpool,Tottenham,Away,2,1,8,4,W,0.5,3,0,Defansif,16
+2025-12-20,2526,2025-26,Man City,West Ham,Home,3,0,17,8,W,0.4706,3,1,Agresif,16
+2025-12-20,2526,2025-26,Newcastle,Chelsea,Home,2,2,11,5,D,0.4545,1,0,Defansif,16
+2025-12-20,2526,2025-26,Sunderland,Brighton,Away,0,0,14,6,D,0.4286,1,0,Defansif,16
+2025-12-20,2526,2025-26,Tottenham,Liverpool,Home,1,2,15,4,L,0.2667,0,2,Dengeli,16
+2025-12-20,2526,2025-26,West Ham,Man City,Away,0,3,7,3,L,0.4286,0,0,Defansif,16
+2025-12-20,2526,2025-26,Wolves,Brentford,Home,0,2,9,2,L,0.2222,0,2,Dengeli,16
+2025-12-21,2526,2025-26,Aston Villa,Man United,Home,2,1,12,4,W,0.3333,3,0,Defansif,16
+2025-12-21,2526,2025-26,Man United,Aston Villa,Away,1,2,15,6,L,0.4,0,0,Defansif,16
+2025-12-22,2526,2025-26,Fulham,Nott'm Forest,Home,1,0,11,1,W,0.0909,3,2,Dengeli,16
+2025-12-22,2526,2025-26,Nott'm Forest,Fulham,Away,0,1,12,2,L,0.1667,0,2,Dengeli,16
+2025-12-26,2526,2025-26,Man United,Newcastle,Home,1,0,10,4,W,0.4,3,0,Defansif,17
+2025-12-26,2526,2025-26,Newcastle,Man United,Away,0,1,16,3,L,0.1875,0,2,Dengeli,17
+2025-12-27,2526,2025-26,Arsenal,Brighton,Home,2,1,24,6,W,0.25,3,1,Agresif,17
+2025-12-27,2526,2025-26,Aston Villa,Chelsea,Away,2,1,11,8,W,0.7273,3,0,Defansif,17
+2025-12-27,2526,2025-26,Bournemouth,Brentford,Away,1,4,20,10,L,0.5,0,1,Agresif,17
+2025-12-27,2526,2025-26,Brentford,Bournemouth,Home,4,1,15,7,W,0.4667,3,1,Agresif,17
+2025-12-27,2526,2025-26,Brighton,Arsenal,Away,1,2,8,3,L,0.375,0,0,Defansif,17
+2025-12-27,2526,2025-26,Burnley,Everton,Home,0,0,16,0,D,0.0,1,2,Dengeli,17
+2025-12-27,2526,2025-26,Chelsea,Aston Villa,Home,1,2,14,3,L,0.2143,0,2,Dengeli,17
+2025-12-27,2526,2025-26,Everton,Burnley,Away,0,0,15,6,D,0.4,1,0,Defansif,17
+2025-12-27,2526,2025-26,Fulham,West Ham,Away,1,0,15,4,W,0.2667,3,2,Dengeli,17
+2025-12-27,2526,2025-26,Liverpool,Wolves,Home,2,1,14,4,W,0.2857,3,2,Dengeli,17
+2025-12-27,2526,2025-26,Man City,Nott'm Forest,Away,2,1,16,5,W,0.3125,3,1,Agresif,17
+2025-12-27,2526,2025-26,Nott'm Forest,Man City,Home,1,2,7,2,L,0.2857,0,2,Dengeli,17
+2025-12-27,2526,2025-26,West Ham,Fulham,Home,0,1,11,2,L,0.1818,0,2,Dengeli,17
+2025-12-27,2526,2025-26,Wolves,Liverpool,Away,1,2,9,4,L,0.4444,0,0,Defansif,17
+2025-12-28,2526,2025-26,Crystal Palace,Tottenham,Home,0,1,15,2,L,0.1333,0,2,Dengeli,17
+2025-12-28,2526,2025-26,Leeds,Sunderland,Away,1,1,17,6,D,0.3529,1,1,Agresif,17
+2025-12-28,2526,2025-26,Sunderland,Leeds,Home,1,1,8,3,D,0.375,1,0,Defansif,17
+2025-12-28,2526,2025-26,Tottenham,Crystal Palace,Away,1,0,8,4,W,0.5,3,0,Defansif,17
+2025-12-30,2526,2025-26,Arsenal,Aston Villa,Home,4,1,22,7,W,0.3182,3,1,Agresif,18
+2025-12-30,2526,2025-26,Aston Villa,Arsenal,Away,1,4,11,3,L,0.2727,0,2,Dengeli,18
+2025-12-30,2526,2025-26,Bournemouth,Chelsea,Away,2,2,17,6,D,0.3529,1,1,Agresif,18
+2025-12-30,2526,2025-26,Brighton,West Ham,Away,2,2,16,6,D,0.375,1,1,Agresif,18
+2025-12-30,2526,2025-26,Burnley,Newcastle,Home,1,3,15,4,L,0.2667,0,2,Dengeli,18
+2025-12-30,2526,2025-26,Chelsea,Bournemouth,Home,2,2,17,3,D,0.1765,1,2,Dengeli,18
+2025-12-30,2526,2025-26,Everton,Nott'm Forest,Away,2,0,11,3,W,0.2727,3,2,Dengeli,18
+2025-12-30,2526,2025-26,Man United,Wolves,Home,1,1,15,6,D,0.4,1,1,Agresif,18
+2025-12-30,2526,2025-26,Newcastle,Burnley,Away,3,1,20,9,W,0.45,3,1,Agresif,18
+2025-12-30,2526,2025-26,Nott'm Forest,Everton,Home,0,2,21,6,L,0.2857,0,1,Agresif,18
+2025-12-30,2526,2025-26,West Ham,Brighton,Home,2,2,10,4,D,0.4,1,0,Defansif,18
+2025-12-30,2526,2025-26,Wolves,Man United,Away,1,1,11,4,D,0.3636,1,0,Defansif,18
+2026-01-01,2526,2025-26,Brentford,Tottenham,Home,0,0,7,2,D,0.2857,1,2,Dengeli,18
+2026-01-01,2526,2025-26,Crystal Palace,Fulham,Home,1,1,11,2,D,0.1818,1,2,Dengeli,18
+2026-01-01,2526,2025-26,Fulham,Crystal Palace,Away,1,1,17,5,D,0.2941,1,1,Agresif,18
+2026-01-01,2526,2025-26,Leeds,Liverpool,Away,0,0,4,2,D,0.5,1,0,Defansif,18
+2026-01-01,2526,2025-26,Liverpool,Leeds,Home,0,0,19,4,D,0.2105,1,2,Dengeli,18
+2026-01-01,2526,2025-26,Man City,Sunderland,Away,0,0,14,4,D,0.2857,1,2,Dengeli,18
+2026-01-01,2526,2025-26,Sunderland,Man City,Home,0,0,10,4,D,0.4,1,2,Dengeli,18
+2026-01-01,2526,2025-26,Tottenham,Brentford,Away,0,0,9,3,D,0.3333,1,2,Dengeli,18
+2026-01-03,2526,2025-26,Arsenal,Bournemouth,Away,3,2,12,5,W,0.4167,3,0,Defansif,19
+2026-01-03,2526,2025-26,Aston Villa,Nott'm Forest,Home,3,1,11,4,W,0.3636,3,0,Defansif,19
+2026-01-03,2526,2025-26,Bournemouth,Arsenal,Home,2,3,15,3,L,0.2,0,2,Dengeli,19
+2026-01-03,2526,2025-26,Brighton,Burnley,Home,2,0,15,4,W,0.2667,3,1,Agresif,19
+2026-01-03,2526,2025-26,Burnley,Brighton,Away,0,2,5,3,L,0.6,0,0,Defansif,19
+2026-01-03,2526,2025-26,Nott'm Forest,Aston Villa,Away,1,3,10,5,L,0.5,0,0,Defansif,19
+2026-01-03,2526,2025-26,West Ham,Wolves,Away,0,3,6,0,L,0.0,0,2,Dengeli,19
+2026-01-03,2526,2025-26,Wolves,West Ham,Home,3,0,11,8,W,0.7273,3,1,Agresif,19
+2026-01-04,2526,2025-26,Brentford,Everton,Away,4,2,11,7,W,0.6364,3,0,Defansif,19
+2026-01-04,2526,2025-26,Chelsea,Man City,Away,1,1,8,3,D,0.375,1,0,Defansif,19
+2026-01-04,2526,2025-26,Crystal Palace,Newcastle,Away,0,2,11,1,L,0.0909,0,2,Dengeli,19
+2026-01-04,2526,2025-26,Everton,Brentford,Home,2,4,14,6,L,0.4286,0,0,Defansif,19
+2026-01-04,2526,2025-26,Fulham,Liverpool,Home,2,2,8,2,D,0.25,1,2,Dengeli,19
+2026-01-04,2526,2025-26,Leeds,Man United,Home,1,1,11,3,D,0.2727,1,2,Dengeli,19
+2026-01-04,2526,2025-26,Liverpool,Fulham,Away,2,2,10,2,D,0.2,1,2,Dengeli,19
+2026-01-04,2526,2025-26,Man City,Chelsea,Home,1,1,14,3,D,0.2143,1,2,Dengeli,19
+2026-01-04,2526,2025-26,Man United,Leeds,Away,1,1,15,2,D,0.1333,1,2,Dengeli,19
+2026-01-04,2526,2025-26,Newcastle,Crystal Palace,Home,2,0,12,7,W,0.5833,3,1,Agresif,19
+2026-01-04,2526,2025-26,Sunderland,Tottenham,Away,1,1,10,3,D,0.3,1,2,Dengeli,19
+2026-01-04,2526,2025-26,Tottenham,Sunderland,Home,1,1,13,5,D,0.3846,1,0,Defansif,19
+2026-01-06,2526,2025-26,Nott'm Forest,West Ham,Away,2,1,13,5,W,0.3846,3,0,Defansif,20
+2026-01-06,2526,2025-26,West Ham,Nott'm Forest,Home,1,2,14,3,L,0.2143,0,2,Dengeli,20
+2026-01-07,2526,2025-26,Aston Villa,Crystal Palace,Away,0,0,15,3,D,0.2,1,2,Dengeli,20
+2026-01-07,2526,2025-26,Bournemouth,Tottenham,Home,3,2,11,3,W,0.2727,3,2,Dengeli,20
+2026-01-07,2526,2025-26,Brentford,Sunderland,Home,3,0,18,6,W,0.3333,3,1,Agresif,20
+2026-01-07,2526,2025-26,Brighton,Man City,Away,1,1,6,3,D,0.5,1,0,Defansif,20
+2026-01-07,2526,2025-26,Burnley,Man United,Home,2,2,7,1,D,0.1429,1,2,Dengeli,20
+2026-01-07,2526,2025-26,Chelsea,Fulham,Away,1,2,14,6,L,0.4286,0,0,Defansif,20
+2026-01-07,2526,2025-26,Crystal Palace,Aston Villa,Home,0,0,11,5,D,0.4545,1,0,Defansif,20
+2026-01-07,2526,2025-26,Everton,Wolves,Home,1,1,13,2,D,0.1538,1,2,Dengeli,20
+2026-01-07,2526,2025-26,Fulham,Chelsea,Home,2,1,16,5,W,0.3125,3,1,Agresif,20
+2026-01-07,2526,2025-26,Leeds,Newcastle,Away,3,4,14,6,L,0.4286,0,0,Defansif,20
+2026-01-07,2526,2025-26,Man City,Brighton,Home,1,1,22,6,D,0.2727,1,1,Agresif,20
+2026-01-07,2526,2025-26,Man United,Burnley,Away,2,2,30,10,D,0.3333,1,1,Agresif,20
+2026-01-07,2526,2025-26,Newcastle,Leeds,Home,4,3,18,8,W,0.4444,3,1,Agresif,20
+2026-01-07,2526,2025-26,Sunderland,Brentford,Away,0,3,11,3,L,0.2727,0,2,Dengeli,20
+2026-01-07,2526,2025-26,Tottenham,Bournemouth,Away,2,3,16,4,L,0.25,0,2,Dengeli,20
+2026-01-07,2526,2025-26,Wolves,Everton,Away,1,1,13,4,D,0.3077,1,2,Dengeli,20
+2026-01-08,2526,2025-26,Arsenal,Liverpool,Home,0,0,9,4,D,0.4444,1,0,Defansif,20
+2026-01-08,2526,2025-26,Liverpool,Arsenal,Away,0,0,8,0,D,0.0,1,2,Dengeli,20
+2026-01-17,2526,2025-26,Arsenal,Nott'm Forest,Away,0,0,15,3,D,0.2,1,2,Dengeli,21
+2026-01-17,2526,2025-26,Brentford,Chelsea,Away,0,2,15,5,L,0.3333,0,2,Dengeli,21
+2026-01-17,2526,2025-26,Burnley,Liverpool,Away,1,1,7,1,D,0.1429,1,2,Dengeli,21
+2026-01-17,2526,2025-26,Chelsea,Brentford,Home,2,0,6,2,W,0.3333,3,2,Dengeli,21
+2026-01-17,2526,2025-26,Crystal Palace,Sunderland,Away,1,2,6,2,L,0.3333,0,2,Dengeli,21
+2026-01-17,2526,2025-26,Fulham,Leeds,Away,0,1,8,1,L,0.125,0,2,Dengeli,21
+2026-01-17,2526,2025-26,Leeds,Fulham,Home,1,0,14,5,W,0.3571,3,1,Agresif,21
+2026-01-17,2526,2025-26,Liverpool,Burnley,Home,1,1,32,11,D,0.3438,1,1,Agresif,21
+2026-01-17,2526,2025-26,Man City,Man United,Away,0,2,7,1,L,0.1429,0,2,Dengeli,21
+2026-01-17,2526,2025-26,Man United,Man City,Home,2,0,11,7,W,0.6364,3,0,Defansif,21
+2026-01-17,2526,2025-26,Nott'm Forest,Arsenal,Home,0,0,6,0,D,0.0,1,2,Dengeli,21
+2026-01-17,2526,2025-26,Sunderland,Crystal Palace,Home,2,1,13,7,W,0.5385,3,1,Agresif,21
+2026-01-17,2526,2025-26,Tottenham,West Ham,Home,1,2,21,6,L,0.2857,0,1,Agresif,21
+2026-01-17,2526,2025-26,West Ham,Tottenham,Away,2,1,17,4,W,0.2353,3,1,Agresif,21
+2026-01-18,2526,2025-26,Aston Villa,Everton,Home,0,1,18,5,L,0.2778,0,2,Dengeli,21
+2026-01-18,2526,2025-26,Everton,Aston Villa,Away,1,0,9,3,W,0.3333,3,2,Dengeli,21
+2026-01-18,2526,2025-26,Newcastle,Wolves,Away,0,0,12,2,D,0.1667,1,2,Dengeli,21
+2026-01-18,2526,2025-26,Wolves,Newcastle,Home,0,0,6,2,D,0.3333,1,2,Dengeli,21
+2026-01-19,2526,2025-26,Bournemouth,Brighton,Away,1,1,11,2,D,0.1818,1,2,Dengeli,21
+2026-01-19,2526,2025-26,Brighton,Bournemouth,Home,1,1,17,5,D,0.2941,1,1,Agresif,21
+2026-01-24,2526,2025-26,Bournemouth,Liverpool,Home,3,2,12,5,W,0.4167,3,0,Defansif,22
+2026-01-24,2526,2025-26,Brighton,Fulham,Away,1,2,13,5,L,0.3846,0,0,Defansif,22
+2026-01-24,2526,2025-26,Burnley,Tottenham,Home,2,2,9,4,D,0.4444,1,0,Defansif,22
+2026-01-24,2526,2025-26,Fulham,Brighton,Home,2,1,12,4,W,0.3333,3,0,Defansif,22
+2026-01-24,2526,2025-26,Liverpool,Bournemouth,Away,2,3,14,4,L,0.2857,0,2,Dengeli,22
+2026-01-24,2526,2025-26,Man City,Wolves,Home,2,0,11,4,W,0.3636,3,0,Defansif,22
+2026-01-24,2526,2025-26,Sunderland,West Ham,Away,1,3,7,2,L,0.2857,0,2,Dengeli,22
+2026-01-24,2526,2025-26,Tottenham,Burnley,Away,2,2,18,11,D,0.6111,1,1,Agresif,22
+2026-01-24,2526,2025-26,West Ham,Sunderland,Home,3,1,13,5,W,0.3846,3,1,Agresif,22
+2026-01-24,2526,2025-26,Wolves,Man City,Away,0,2,11,1,L,0.0909,0,2,Dengeli,22
+2026-01-25,2526,2025-26,Arsenal,Man United,Home,2,3,15,4,L,0.2667,0,2,Dengeli,22
+2026-01-25,2526,2025-26,Aston Villa,Newcastle,Away,2,0,14,8,W,0.5714,3,1,Agresif,22
+2026-01-25,2526,2025-26,Brentford,Nott'm Forest,Home,0,2,10,1,L,0.1,0,2,Dengeli,22
+2026-01-25,2526,2025-26,Chelsea,Crystal Palace,Away,3,1,10,6,W,0.6,3,0,Defansif,22
+2026-01-25,2526,2025-26,Crystal Palace,Chelsea,Home,1,3,13,7,L,0.5385,0,0,Defansif,22
+2026-01-25,2526,2025-26,Man United,Arsenal,Away,3,2,10,3,W,0.3,3,0,Defansif,22
+2026-01-25,2526,2025-26,Newcastle,Aston Villa,Home,0,2,15,4,L,0.2667,0,2,Dengeli,22
+2026-01-25,2526,2025-26,Nott'm Forest,Brentford,Away,2,0,7,2,W,0.2857,3,2,Dengeli,22
+2026-01-26,2526,2025-26,Everton,Leeds,Home,1,1,10,3,D,0.3,1,2,Dengeli,22
+2026-01-26,2526,2025-26,Leeds,Everton,Away,1,1,14,4,D,0.2857,1,2,Dengeli,22
+2026-01-31,2526,2025-26,Arsenal,Leeds,Away,4,0,14,8,W,0.5714,3,1,Agresif,23
+2026-01-31,2526,2025-26,Bournemouth,Wolves,Away,2,0,9,4,W,0.4444,3,0,Defansif,23
+2026-01-31,2526,2025-26,Brighton,Everton,Home,1,1,11,2,D,0.1818,1,2,Dengeli,23
+2026-01-31,2526,2025-26,Chelsea,West Ham,Home,3,2,14,6,W,0.4286,3,1,Agresif,23
+2026-01-31,2526,2025-26,Everton,Brighton,Away,1,1,7,4,D,0.5714,1,0,Defansif,23
+2026-01-31,2526,2025-26,Leeds,Arsenal,Home,0,4,3,1,L,0.3333,0,2,Dengeli,23
+2026-01-31,2526,2025-26,Liverpool,Newcastle,Home,4,1,17,7,W,0.4118,3,1,Agresif,23
+2026-01-31,2526,2025-26,Newcastle,Liverpool,Away,1,4,8,2,L,0.25,0,2,Dengeli,23
+2026-01-31,2526,2025-26,West Ham,Chelsea,Away,2,3,11,6,L,0.5455,0,0,Defansif,23
+2026-01-31,2526,2025-26,Wolves,Bournemouth,Home,0,2,17,7,L,0.4118,0,0,Defansif,23
+2026-02-01,2526,2025-26,Aston Villa,Brentford,Home,0,1,27,5,L,0.1852,0,1,Agresif,23
+2026-02-01,2526,2025-26,Brentford,Aston Villa,Away,1,0,6,2,W,0.3333,3,2,Dengeli,23
+2026-02-01,2526,2025-26,Crystal Palace,Nott'm Forest,Away,1,1,14,3,D,0.2143,1,2,Dengeli,23
+2026-02-01,2526,2025-26,Fulham,Man United,Away,2,3,14,6,L,0.4286,0,0,Defansif,23
+2026-02-01,2526,2025-26,Man City,Tottenham,Away,2,2,15,3,D,0.2,1,2,Dengeli,23
+2026-02-01,2526,2025-26,Man United,Fulham,Home,3,2,13,6,W,0.4615,3,1,Agresif,23
+2026-02-01,2526,2025-26,Nott'm Forest,Crystal Palace,Home,1,1,9,1,D,0.1111,1,2,Dengeli,23
+2026-02-01,2526,2025-26,Tottenham,Man City,Home,2,2,12,6,D,0.5,1,0,Defansif,23
+2026-02-02,2526,2025-26,Burnley,Sunderland,Away,0,3,5,0,L,0.0,0,2,Dengeli,23
+2026-02-02,2526,2025-26,Sunderland,Burnley,Home,3,0,14,5,W,0.3571,3,1,Agresif,23
+2026-02-06,2526,2025-26,Leeds,Nott'm Forest,Home,3,1,14,5,W,0.3571,3,1,Agresif,24
+2026-02-06,2526,2025-26,Nott'm Forest,Leeds,Away,1,3,16,6,L,0.375,0,0,Defansif,24
+2026-02-07,2526,2025-26,Arsenal,Sunderland,Home,3,0,16,5,W,0.3125,3,1,Agresif,24
+2026-02-07,2526,2025-26,Aston Villa,Bournemouth,Away,1,1,7,4,D,0.5714,1,0,Defansif,24
+2026-02-07,2526,2025-26,Bournemouth,Aston Villa,Home,1,1,20,9,D,0.45,1,1,Agresif,24
+2026-02-07,2526,2025-26,Brentford,Newcastle,Away,3,2,11,5,W,0.4545,3,0,Defansif,24
+2026-02-07,2526,2025-26,Burnley,West Ham,Home,0,2,18,5,L,0.2778,0,2,Dengeli,24
+2026-02-07,2526,2025-26,Chelsea,Wolves,Away,3,1,15,6,W,0.4,3,1,Agresif,24
+2026-02-07,2526,2025-26,Everton,Fulham,Away,2,1,16,3,W,0.1875,3,2,Dengeli,24
+2026-02-07,2526,2025-26,Fulham,Everton,Home,1,2,13,3,L,0.2308,0,2,Dengeli,24
+2026-02-07,2526,2025-26,Man United,Tottenham,Home,2,0,23,10,W,0.4348,3,1,Agresif,24
+2026-02-07,2526,2025-26,Newcastle,Brentford,Home,2,3,16,4,L,0.25,0,2,Dengeli,24
+2026-02-07,2526,2025-26,Sunderland,Arsenal,Away,0,3,5,3,L,0.6,0,0,Defansif,24
+2026-02-07,2526,2025-26,Tottenham,Man United,Away,0,2,7,1,L,0.1429,0,2,Dengeli,24
+2026-02-07,2526,2025-26,West Ham,Burnley,Away,2,0,6,4,W,0.6667,3,0,Defansif,24
+2026-02-07,2526,2025-26,Wolves,Chelsea,Home,1,3,11,3,L,0.2727,0,2,Dengeli,24
+2026-02-08,2526,2025-26,Brighton,Crystal Palace,Home,0,1,7,2,L,0.2857,0,2,Dengeli,24
+2026-02-08,2526,2025-26,Crystal Palace,Brighton,Away,1,0,7,4,W,0.5714,3,0,Defansif,24
+2026-02-08,2526,2025-26,Liverpool,Man City,Home,1,2,15,4,L,0.2667,0,2,Dengeli,24
+2026-02-08,2526,2025-26,Man City,Liverpool,Away,2,1,17,7,W,0.4118,3,1,Agresif,24
+2026-02-10,2526,2025-26,Bournemouth,Everton,Away,2,1,11,4,W,0.3636,3,0,Defansif,25
+2026-02-10,2526,2025-26,Chelsea,Leeds,Home,2,2,19,4,D,0.2105,1,1,Agresif,25
+2026-02-10,2526,2025-26,Everton,Bournemouth,Home,1,2,16,6,L,0.375,0,1,Agresif,25
+2026-02-10,2526,2025-26,Leeds,Chelsea,Away,2,2,4,2,D,0.5,1,0,Defansif,25
+2026-02-10,2526,2025-26,Man United,West Ham,Away,1,1,9,3,D,0.3333,1,2,Dengeli,25
+2026-02-10,2526,2025-26,Newcastle,Tottenham,Away,2,1,21,5,W,0.2381,3,1,Agresif,25
+2026-02-10,2526,2025-26,Tottenham,Newcastle,Home,1,2,16,2,L,0.125,0,2,Dengeli,25
+2026-02-10,2526,2025-26,West Ham,Man United,Home,1,1,7,3,D,0.4286,1,0,Defansif,25
+2026-02-11,2526,2025-26,Aston Villa,Brighton,Home,1,0,15,1,W,0.0667,3,2,Dengeli,25
+2026-02-11,2526,2025-26,Brighton,Aston Villa,Away,0,1,9,3,L,0.3333,0,2,Dengeli,25
+2026-02-11,2526,2025-26,Burnley,Crystal Palace,Away,3,2,8,3,W,0.375,3,0,Defansif,25
+2026-02-11,2526,2025-26,Crystal Palace,Burnley,Home,2,3,21,3,L,0.1429,0,2,Dengeli,25
+2026-02-11,2526,2025-26,Fulham,Man City,Away,0,3,14,3,L,0.2143,0,2,Dengeli,25
+2026-02-11,2526,2025-26,Liverpool,Sunderland,Away,1,0,23,3,W,0.1304,3,2,Dengeli,25
+2026-02-11,2526,2025-26,Man City,Fulham,Home,3,0,13,5,W,0.3846,3,1,Agresif,25
+2026-02-11,2526,2025-26,Nott'm Forest,Wolves,Home,0,0,35,10,D,0.2857,1,1,Agresif,25
+2026-02-11,2526,2025-26,Sunderland,Liverpool,Home,0,1,11,2,L,0.1818,0,2,Dengeli,25
+2026-02-11,2526,2025-26,Wolves,Nott'm Forest,Away,0,0,7,3,D,0.4286,1,0,Defansif,25
+2026-02-12,2526,2025-26,Arsenal,Brentford,Away,1,1,7,2,D,0.2857,1,2,Dengeli,25
+2026-02-12,2526,2025-26,Brentford,Arsenal,Home,1,1,12,3,D,0.25,1,2,Dengeli,25
+2026-02-18,2526,2025-26,Arsenal,Wolves,Away,2,2,10,4,D,0.4,1,0,Defansif,26
+2026-02-18,2526,2025-26,Wolves,Arsenal,Home,2,2,5,2,D,0.4,1,0,Defansif,26
+2026-02-21,2526,2025-26,Aston Villa,Leeds,Home,1,1,16,4,D,0.25,1,2,Dengeli,26
+2026-02-21,2526,2025-26,Bournemouth,West Ham,Away,0,0,10,5,D,0.5,1,0,Defansif,26
+2026-02-21,2526,2025-26,Brentford,Brighton,Home,0,2,13,3,L,0.2308,0,2,Dengeli,26
+2026-02-21,2526,2025-26,Brighton,Brentford,Away,2,0,11,7,W,0.6364,3,0,Defansif,26
+2026-02-21,2526,2025-26,Burnley,Chelsea,Away,1,1,12,4,D,0.3333,1,2,Dengeli,26
+2026-02-21,2526,2025-26,Chelsea,Burnley,Home,1,1,12,2,D,0.1667,1,2,Dengeli,26
+2026-02-21,2526,2025-26,Leeds,Aston Villa,Away,1,1,14,4,D,0.2857,1,2,Dengeli,26
+2026-02-21,2526,2025-26,Man City,Newcastle,Home,2,1,15,7,W,0.4667,3,1,Agresif,26
+2026-02-21,2526,2025-26,Newcastle,Man City,Away,1,2,13,7,L,0.5385,0,0,Defansif,26
+2026-02-21,2526,2025-26,West Ham,Bournemouth,Home,0,0,20,3,D,0.15,1,2,Dengeli,26
+2026-02-22,2526,2025-26,Arsenal,Tottenham,Away,4,1,20,7,W,0.35,3,1,Agresif,27
+2026-02-22,2526,2025-26,Crystal Palace,Wolves,Home,1,0,14,3,W,0.2143,3,2,Dengeli,26
+2026-02-22,2526,2025-26,Fulham,Sunderland,Away,3,1,12,4,W,0.3333,3,0,Defansif,26
+2026-02-22,2526,2025-26,Liverpool,Nott'm Forest,Away,1,0,10,4,W,0.4,3,0,Defansif,26
+2026-02-22,2526,2025-26,Nott'm Forest,Liverpool,Home,0,1,18,2,L,0.1111,0,2,Dengeli,26
+2026-02-22,2526,2025-26,Sunderland,Fulham,Home,1,3,12,2,L,0.1667,0,2,Dengeli,26
+2026-02-22,2526,2025-26,Tottenham,Arsenal,Home,1,4,6,5,L,0.8333,0,0,Defansif,26
+2026-02-22,2526,2025-26,Wolves,Crystal Palace,Away,0,1,12,7,L,0.5833,0,0,Defansif,27
+2026-02-23,2526,2025-26,Everton,Man United,Home,0,1,12,4,L,0.3333,0,2,Dengeli,26
+2026-02-23,2526,2025-26,Man United,Everton,Away,1,0,11,3,W,0.2727,3,2,Dengeli,26
+2026-02-27,2526,2025-26,Aston Villa,Wolves,Away,0,2,14,5,L,0.3571,0,2,Dengeli,27
+2026-02-27,2526,2025-26,Wolves,Aston Villa,Home,2,0,9,2,W,0.2222,3,2,Dengeli,28
+2026-02-28,2526,2025-26,Bournemouth,Sunderland,Home,1,1,21,5,D,0.2381,1,1,Agresif,27
+2026-02-28,2526,2025-26,Brentford,Burnley,Away,4,3,16,7,W,0.4375,3,1,Agresif,27
+2026-02-28,2526,2025-26,Burnley,Brentford,Home,3,4,12,3,L,0.25,0,2,Dengeli,27
+2026-02-28,2526,2025-26,Everton,Newcastle,Away,3,2,9,5,W,0.5556,3,0,Defansif,27
+2026-02-28,2526,2025-26,Leeds,Man City,Home,0,1,14,2,L,0.1429,0,2,Dengeli,27
+2026-02-28,2526,2025-26,Liverpool,West Ham,Home,5,2,18,7,W,0.3889,3,1,Agresif,27
+2026-02-28,2526,2025-26,Man City,Leeds,Away,1,0,14,5,W,0.3571,3,1,Agresif,27
+2026-02-28,2526,2025-26,Newcastle,Everton,Home,2,3,17,7,L,0.4118,0,1,Agresif,27
+2026-02-28,2526,2025-26,Sunderland,Bournemouth,Away,1,1,8,4,D,0.5,1,0,Defansif,27
+2026-02-28,2526,2025-26,West Ham,Liverpool,Away,2,5,11,4,L,0.3636,0,0,Defansif,27
+2026-03-01,2526,2025-26,Arsenal,Chelsea,Home,2,1,12,5,W,0.4167,3,0,Defansif,28
+2026-03-01,2526,2025-26,Brighton,Nott'm Forest,Home,2,1,14,7,W,0.5,3,1,Agresif,27
+2026-03-01,2526,2025-26,Chelsea,Arsenal,Away,1,2,9,3,L,0.3333,0,2,Dengeli,27
+2026-03-01,2526,2025-26,Crystal Palace,Man United,Away,1,2,8,3,L,0.375,0,0,Defansif,27
+2026-03-01,2526,2025-26,Fulham,Tottenham,Home,2,1,18,4,W,0.2222,3,1,Agresif,27
+2026-03-01,2526,2025-26,Man United,Crystal Palace,Home,2,1,20,11,W,0.55,3,1,Agresif,27
+2026-03-01,2526,2025-26,Nott'm Forest,Brighton,Away,1,2,13,4,L,0.3077,0,2,Dengeli,27
+2026-03-01,2526,2025-26,Tottenham,Fulham,Away,1,2,13,1,L,0.0769,0,2,Dengeli,27
+2026-03-03,2526,2025-26,Bournemouth,Brentford,Home,0,0,13,2,D,0.1538,1,2,Dengeli,28
+2026-03-03,2526,2025-26,Brentford,Bournemouth,Away,0,0,5,2,D,0.4,1,2,Dengeli,28
+2026-03-03,2526,2025-26,Burnley,Everton,Away,0,2,5,2,L,0.4,0,2,Dengeli,28
+2026-03-03,2526,2025-26,Everton,Burnley,Home,2,0,14,5,W,0.3571,3,1,Agresif,28
+2026-03-03,2526,2025-26,Leeds,Sunderland,Home,0,1,18,4,L,0.2222,0,2,Dengeli,28
+2026-03-03,2526,2025-26,Liverpool,Wolves,Away,1,2,19,7,L,0.3684,0,1,Agresif,28
+2026-03-03,2526,2025-26,Sunderland,Leeds,Away,1,0,3,1,W,0.3333,3,2,Dengeli,28
+2026-03-03,2526,2025-26,Wolves,Liverpool,Home,2,1,4,3,W,0.75,3,0,Defansif,29
+2026-03-04,2526,2025-26,Arsenal,Brighton,Away,1,0,7,2,W,0.2857,3,2,Dengeli,29
+2026-03-04,2526,2025-26,Aston Villa,Chelsea,Home,1,4,9,4,L,0.4444,0,0,Defansif,28
+2026-03-04,2526,2025-26,Brighton,Arsenal,Home,0,1,11,3,L,0.2727,0,2,Dengeli,28
+2026-03-04,2526,2025-26,Chelsea,Aston Villa,Away,4,1,15,8,W,0.5333,3,1,Agresif,28
+2026-03-04,2526,2025-26,Fulham,West Ham,Home,0,1,13,5,L,0.3846,0,0,Defansif,28
+2026-03-04,2526,2025-26,Man City,Nott'm Forest,Home,2,2,21,7,D,0.3333,1,1,Agresif,28
+2026-03-04,2526,2025-26,Man United,Newcastle,Away,1,2,14,5,L,0.3571,0,0,Defansif,28
+2026-03-04,2526,2025-26,Newcastle,Man United,Home,2,1,12,5,W,0.4167,3,0,Defansif,28
+2026-03-04,2526,2025-26,Nott'm Forest,Man City,Away,2,2,9,4,D,0.4444,1,0,Defansif,28
+2026-03-04,2526,2025-26,West Ham,Fulham,Away,1,0,9,3,W,0.3333,3,2,Dengeli,28
+2026-03-05,2526,2025-26,Crystal Palace,Tottenham,Away,3,1,9,4,W,0.4444,3,0,Defansif,28
+2026-03-05,2526,2025-26,Tottenham,Crystal Palace,Home,1,3,12,4,L,0.3333,0,0,Defansif,28
+2026-03-14,2526,2025-26,Arsenal,Everton,Home,2,0,25,7,W,0.28,3,1,Agresif,30
+2026-03-14,2526,2025-26,Bournemouth,Burnley,Away,0,0,22,3,D,0.1364,1,2,Dengeli,29
+2026-03-14,2526,2025-26,Brighton,Sunderland,Away,1,0,12,4,W,0.3333,3,2,Dengeli,29
+2026-03-14,2526,2025-26,Burnley,Bournemouth,Home,0,0,15,2,D,0.1333,1,2,Dengeli,29
+2026-03-14,2526,2025-26,Chelsea,Newcastle,Home,0,1,22,3,L,0.1364,0,2,Dengeli,29
+2026-03-14,2526,2025-26,Everton,Arsenal,Away,0,2,9,3,L,0.3333,0,2,Dengeli,29
+2026-03-14,2526,2025-26,Man City,West Ham,Away,1,1,24,6,D,0.25,1,1,Agresif,29
+2026-03-14,2526,2025-26,Newcastle,Chelsea,Away,1,0,7,5,W,0.7143,3,0,Defansif,29
+2026-03-14,2526,2025-26,Sunderland,Brighton,Home,0,1,14,4,L,0.2857,0,2,Dengeli,29
+2026-03-14,2526,2025-26,West Ham,Man City,Home,1,1,1,1,D,1.0,1,0,Defansif,29
+2026-03-15,2526,2025-26,Aston Villa,Man United,Away,1,3,9,2,L,0.2222,0,2,Dengeli,29
+2026-03-15,2526,2025-26,Crystal Palace,Leeds,Home,0,0,12,0,D,0.0,1,2,Dengeli,29
+2026-03-15,2526,2025-26,Fulham,Nott'm Forest,Away,0,0,5,0,D,0.0,1,2,Dengeli,29
+2026-03-15,2526,2025-26,Leeds,Crystal Palace,Away,0,0,10,3,D,0.3,1,2,Dengeli,29
+2026-03-15,2526,2025-26,Liverpool,Tottenham,Home,1,1,17,4,D,0.2353,1,2,Dengeli,29
+2026-03-15,2526,2025-26,Man United,Aston Villa,Home,3,1,16,6,W,0.375,3,1,Agresif,29
+2026-03-15,2526,2025-26,Nott'm Forest,Fulham,Home,0,0,11,2,D,0.1818,1,2,Dengeli,29
+2026-03-15,2526,2025-26,Tottenham,Liverpool,Away,1,1,13,7,D,0.5385,1,0,Defansif,29
+2026-03-16,2526,2025-26,Brentford,Wolves,Home,2,2,10,3,D,0.3,1,2,Dengeli,29
+2026-03-16,2526,2025-26,Wolves,Brentford,Away,2,2,13,4,D,0.3077,1,0,Defansif,30
+2026-03-20,2526,2025-26,Bournemouth,Man United,Home,2,2,16,5,D,0.3125,1,1,Agresif,30
+2026-03-20,2526,2025-26,Man United,Bournemouth,Away,2,2,14,5,D,0.3571,1,0,Defansif,30
+2026-03-21,2526,2025-26,Brentford,Leeds,Away,0,0,6,2,D,0.3333,1,2,Dengeli,30
+2026-03-21,2526,2025-26,Brighton,Liverpool,Home,2,1,16,7,W,0.4375,3,1,Agresif,30
+2026-03-21,2526,2025-26,Burnley,Fulham,Away,1,3,9,5,L,0.5556,0,0,Defansif,30
+2026-03-21,2526,2025-26,Chelsea,Everton,Away,0,3,12,4,L,0.3333,0,2,Dengeli,30
+2026-03-21,2526,2025-26,Everton,Chelsea,Home,3,0,10,9,W,0.9,3,0,Defansif,30
+2026-03-21,2526,2025-26,Fulham,Burnley,Home,3,1,22,6,W,0.2727,3,1,Agresif,30
+2026-03-21,2526,2025-26,Leeds,Brentford,Home,0,0,14,4,D,0.2857,1,2,Dengeli,30
+2026-03-21,2526,2025-26,Liverpool,Brighton,Away,1,2,12,5,L,0.4167,0,0,Defansif,30
+2026-03-22,2526,2025-26,Aston Villa,West Ham,Home,2,0,23,7,W,0.3043,3,1,Agresif,30
+2026-03-22,2526,2025-26,Newcastle,Sunderland,Home,1,2,16,4,L,0.25,0,2,Dengeli,30
+2026-03-22,2526,2025-26,Nott'm Forest,Tottenham,Away,3,0,8,7,W,0.875,3,0,Defansif,30
+2026-03-22,2526,2025-26,Sunderland,Newcastle,Away,2,1,17,7,W,0.4118,3,1,Agresif,30
+2026-03-22,2526,2025-26,Tottenham,Nott'm Forest,Home,0,3,14,3,L,0.2143,0,2,Dengeli,30
+2026-03-22,2526,2025-26,West Ham,Aston Villa,Away,0,2,9,1,L,0.1111,0,2,Dengeli,30
+2026-04-10,2526,2025-26,West Ham,Wolves,Home,4,0,18,7,W,0.3889,3,1,Agresif,31
+2026-04-10,2526,2025-26,Wolves,West Ham,Away,0,4,14,3,L,0.2143,0,2,Dengeli,31
+2026-04-11,2526,2025-26,Arsenal,Bournemouth,Home,1,2,15,3,L,0.2,0,2,Dengeli,31
+2026-04-11,2526,2025-26,Bournemouth,Arsenal,Away,2,1,8,3,W,0.375,3,0,Defansif,31
+2026-04-11,2526,2025-26,Brentford,Everton,Home,2,2,17,4,D,0.2353,1,2,Dengeli,31
+2026-04-11,2526,2025-26,Brighton,Burnley,Away,2,0,13,6,W,0.4615,3,1,Agresif,31
+2026-04-11,2526,2025-26,Burnley,Brighton,Home,0,2,10,5,L,0.5,0,0,Defansif,31
+2026-04-11,2526,2025-26,Everton,Brentford,Away,2,2,14,7,D,0.5,1,1,Agresif,31
+2026-04-11,2526,2025-26,Fulham,Liverpool,Away,0,2,19,4,L,0.2105,0,2,Dengeli,31
+2026-04-11,2526,2025-26,Liverpool,Fulham,Home,2,0,18,5,W,0.2778,3,1,Agresif,31
+2026-04-12,2526,2025-26,Aston Villa,Nott'm Forest,Away,1,1,12,5,D,0.4167,1,0,Defansif,31
+2026-04-12,2526,2025-26,Chelsea,Man City,Home,0,3,12,3,L,0.25,0,2,Dengeli,31
+2026-04-12,2526,2025-26,Crystal Palace,Newcastle,Home,2,1,11,5,W,0.4545,3,0,Defansif,30
+2026-04-12,2526,2025-26,Man City,Chelsea,Away,3,0,18,8,W,0.4444,3,1,Agresif,30
+2026-04-12,2526,2025-26,Newcastle,Crystal Palace,Away,1,2,7,3,L,0.4286,0,0,Defansif,31
+2026-04-12,2526,2025-26,Nott'm Forest,Aston Villa,Home,1,1,15,4,D,0.2667,1,2,Dengeli,31
+2026-04-12,2526,2025-26,Sunderland,Tottenham,Home,1,0,13,2,W,0.1538,3,2,Dengeli,31
+2026-04-12,2526,2025-26,Tottenham,Sunderland,Away,0,1,11,7,L,0.6364,0,0,Defansif,31
+2026-04-13,2526,2025-26,Leeds,Man United,Away,2,1,15,6,W,0.4,3,1,Agresif,31
+2026-04-13,2526,2025-26,Man United,Leeds,Home,1,2,20,9,L,0.45,0,1,Agresif,31
+2026-04-18,2526,2025-26,Bournemouth,Newcastle,Away,2,1,12,3,W,0.25,3,2,Dengeli,32
+2026-04-18,2526,2025-26,Brentford,Fulham,Home,0,0,13,4,D,0.3077,1,2,Dengeli,32
+2026-04-18,2526,2025-26,Brighton,Tottenham,Away,2,2,10,3,D,0.3,1,2,Dengeli,32
+2026-04-18,2526,2025-26,Chelsea,Man United,Home,0,1,21,3,L,0.1429,0,2,Dengeli,32
+2026-04-18,2526,2025-26,Fulham,Brentford,Away,0,0,11,0,D,0.0,1,2,Dengeli,32
+2026-04-18,2526,2025-26,Leeds,Wolves,Home,3,0,17,6,W,0.3529,3,1,Agresif,32
+2026-04-18,2526,2025-26,Man United,Chelsea,Away,1,0,4,1,W,0.25,3,2,Dengeli,32
+2026-04-18,2526,2025-26,Newcastle,Bournemouth,Home,1,2,12,3,L,0.25,0,2,Dengeli,32
+2026-04-18,2526,2025-26,Tottenham,Brighton,Home,2,2,13,6,D,0.4615,1,0,Defansif,32
+2026-04-18,2526,2025-26,Wolves,Leeds,Away,0,3,7,2,L,0.2857,0,2,Dengeli,32
+2026-04-19,2526,2025-26,Arsenal,Man City,Away,1,2,9,3,L,0.3333,0,2,Dengeli,32
+2026-04-19,2526,2025-26,Aston Villa,Sunderland,Home,4,3,15,7,W,0.4667,3,1,Agresif,32
+2026-04-19,2526,2025-26,Burnley,Nott'm Forest,Away,1,4,4,3,L,0.75,0,0,Defansif,32
+2026-04-19,2526,2025-26,Everton,Liverpool,Home,1,2,10,4,L,0.4,0,0,Defansif,32
+2026-04-19,2526,2025-26,Liverpool,Everton,Away,2,1,14,6,W,0.4286,3,1,Agresif,32
+2026-04-19,2526,2025-26,Man City,Arsenal,Home,2,1,15,5,W,0.3333,3,1,Agresif,31
+2026-04-19,2526,2025-26,Nott'm Forest,Burnley,Home,4,1,10,4,W,0.4,3,0,Defansif,32
+2026-04-19,2526,2025-26,Sunderland,Aston Villa,Away,3,4,10,7,L,0.7,0,0,Defansif,32
+2026-04-20,2526,2025-26,Crystal Palace,West Ham,Home,0,0,9,1,D,0.1111,1,2,Dengeli,31
+2026-04-20,2526,2025-26,West Ham,Crystal Palace,Away,0,0,9,4,D,0.4444,1,0,Defansif,32
+2026-04-21,2526,2025-26,Brighton,Chelsea,Home,3,0,15,9,W,0.6,3,1,Agresif,33
+2026-04-21,2526,2025-26,Chelsea,Brighton,Away,0,3,6,0,L,0.0,0,2,Dengeli,33
+2026-04-22,2526,2025-26,Bournemouth,Leeds,Home,2,2,17,7,D,0.4118,1,1,Agresif,33
+2026-04-22,2526,2025-26,Burnley,Man City,Home,0,1,9,1,L,0.1111,0,2,Dengeli,33
+2026-04-22,2526,2025-26,Leeds,Bournemouth,Away,2,2,10,3,D,0.3,1,2,Dengeli,33
+2026-04-22,2526,2025-26,Man City,Burnley,Away,1,0,28,9,W,0.3214,3,1,Agresif,32
+2026-04-24,2526,2025-26,Nott'm Forest,Sunderland,Away,5,0,10,6,W,0.6,3,1,Agresif,33
+2026-04-24,2526,2025-26,Sunderland,Nott'm Forest,Home,0,5,14,4,L,0.2857,0,2,Dengeli,33
+2026-04-25,2526,2025-26,Arsenal,Newcastle,Home,1,0,11,4,W,0.3636,3,2,Dengeli,33
+2026-04-25,2526,2025-26,Aston Villa,Fulham,Away,0,1,10,1,L,0.1,0,2,Dengeli,33
+2026-04-25,2526,2025-26,Crystal Palace,Liverpool,Away,1,3,14,7,L,0.5,0,0,Defansif,32
+2026-04-25,2526,2025-26,Everton,West Ham,Away,1,2,11,3,L,0.2727,0,2,Dengeli,33
+2026-04-25,2526,2025-26,Fulham,Aston Villa,Home,1,0,13,6,W,0.4615,3,0,Defansif,33
+2026-04-25,2526,2025-26,Liverpool,Crystal Palace,Home,3,1,9,3,W,0.3333,3,0,Defansif,33
+2026-04-25,2526,2025-26,Newcastle,Arsenal,Away,0,1,13,3,L,0.2308,0,2,Dengeli,33
+2026-04-25,2526,2025-26,Tottenham,Wolves,Away,1,0,11,2,W,0.1818,3,2,Dengeli,33
+2026-04-25,2526,2025-26,West Ham,Everton,Home,2,1,10,3,W,0.3,3,2,Dengeli,33
+2026-04-25,2526,2025-26,Wolves,Tottenham,Home,0,1,11,2,L,0.1818,0,2,Dengeli,33
+2026-04-27,2526,2025-26,Brentford,Man United,Away,1,2,12,4,L,0.3333,0,2,Dengeli,33
+2026-04-27,2526,2025-26,Man United,Brentford,Home,2,1,11,6,W,0.5455,3,0,Defansif,33

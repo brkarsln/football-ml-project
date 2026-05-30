@@ -10,8 +10,10 @@ import streamlit as st
 import pandas as pd
 import numpy as np
 import matplotlib.pyplot as plt
+import plotly.graph_objects as go
 from sklearn.preprocessing import StandardScaler
 from sklearn.cluster import KMeans
+from sklearn.decomposition import PCA
 from sklearn.metrics import silhouette_score
 from sklearn.model_selection import StratifiedKFold, cross_val_score
 from xgboost import XGBClassifier
@@ -27,11 +29,19 @@ st.set_page_config(
 
 RANDOM_STATE = 42
 N_CLUSTERS   = 3
+HALF         = 19   # İlk yarı eşiği (38 maçlık sezonun yarısı)
 STYLE_COLS   = ['shots', 'shots_on_target', 'shot_accuracy', 'goals_for', 'goals_against']
 TARGETS      = ['top6', 'top10', 'relegation']
-FEATURES     = ['CSR', 'DSC', 'TSI', 'n_matches',
-                'win_rate_z', 'avg_gf_z', 'avg_ga_z', 'goal_diff_z']
-SKF          = StratifiedKFold(n_splits=5, shuffle=True, random_state=RANDOM_STATE)
+
+# YÖNTEM: İlk yarı (ilk 19 maç) profilinden TAM SEZON sıralamasını tahmin et.
+# Zamansal ayrım sayesinde döngüsellik (tautoloji) yoktur — tahmin anında
+# sezon sonu bilinmez, dolayısıyla form değişkenleri de meşrudur.
+# İki özellik seti karşılaştırılır:
+FEAT_TAKTIK = ['CSR', 'DSC', 'TSI', 'n_matches',
+               'pct_Agresif', 'pct_Dengeli', 'pct_Defansif']
+FEAT_FULL   = FEAT_TAKTIK + ['win_rate_z', 'avg_gf_z', 'avg_ga_z', 'goal_diff_z']
+FEATURES    = FEAT_FULL   # ana model
+SKF         = StratifiedKFold(n_splits=5, shuffle=True, random_state=RANDOM_STATE)
 
 CLUSTER_COLORS = {'Agresif': '#e74c3c', 'Dengeli': '#3498db', 'Defansif': '#2ecc71'}
 
@@ -128,11 +138,24 @@ def run_pipeline():
     df_train['cluster_name'] = df_train['cluster'].map(label_map)
     profiles['cluster_name'] = pd.Series(label_map)
 
+    # 2D PCA projeksiyonu (scatter için)
+    pca = PCA(n_components=2, random_state=RANDOM_STATE)
+    X_2d = pca.fit_transform(X)
+    df_train.loc[df_style.index, 'pca_x'] = X_2d[:, 0]
+    df_train.loc[df_style.index, 'pca_y'] = X_2d[:, 1]
+    pca_var = pca.explained_variance_ratio_
+
     # Test setine küme ata
     df_test_style = df_test[STYLE_COLS].fillna(df_test[STYLE_COLS].median())
     X_test = scaler.transform(df_test_style)
     df_test['cluster'] = km_final.predict(X_test)
     df_test['cluster_name'] = df_test['cluster'].map(label_map)
+
+    # --- Maç indeksi (takım-sezon içinde tarihe göre) + ilk yarı ---
+    df_train['midx'] = df_train.sort_values('date').groupby(['team', 'season_label']).cumcount()
+    df_test['midx']  = df_test.sort_values('date').groupby(['team']).cumcount()
+    fh_train = df_train[df_train['midx'] < HALF].copy()   # ilk 19 maç
+    fh_test  = df_test[df_test['midx'] < HALF].copy()
 
     # --- TSI ---
     def compute_tsi(series):
@@ -154,9 +177,15 @@ def run_pipeline():
             rows.append(row)
         return pd.DataFrame(rows)
 
+    # Tam sezon TSI (TSI sekmesi görselleri için)
     tsi_train = tsi_from_df(df_train, ['team', 'season_label'])
     tsi_test  = tsi_from_df(df_test, ['team'])
     tsi_test['season_label'] = '2025-26'
+
+    # İlk yarı TSI (model girdisi)
+    tsi_tr_fh = tsi_from_df(fh_train, ['team', 'season_label'])
+    tsi_te_fh = tsi_from_df(fh_test, ['team'])
+    tsi_te_fh['season_label'] = '2025-26'
 
     # --- Standings ---
     def make_standings(df):
@@ -184,37 +213,66 @@ def run_pipeline():
         gd.columns = group_cols + ['goal_diff']
         return agg.merge(gd, on=group_cols).round(4)
 
-    perf_train = make_perf_features(df_train, ['team', 'season_label'])
-    perf_test  = make_perf_features(df_test, ['team'])
-    perf_test['season_label'] = '2025-26'
+    # --- Küme dağılım oranları ---
+    def cluster_proportions(df, group_cols):
+        ct = (df.dropna(subset=['cluster_name'])
+              .groupby(group_cols)['cluster_name']
+              .value_counts(normalize=True)
+              .unstack(fill_value=0)
+              .reset_index())
+        for c in ['Agresif', 'Dengeli', 'Defansif']:
+            if c not in ct.columns:
+                ct[c] = 0.0
+            ct = ct.rename(columns={c: f'pct_{c}'})
+        return ct[group_cols + ['pct_Agresif', 'pct_Dengeli', 'pct_Defansif']].round(4)
 
+    # --- İlk yarı özellikleri (model girdisi) ---
+    perf_tr_fh = make_perf_features(fh_train, ['team', 'season_label'])
+    perf_te_fh = make_perf_features(fh_test, ['team'])
+    perf_te_fh['season_label'] = '2025-26'
     for col in ['win_rate', 'avg_gf', 'avg_ga', 'goal_diff']:
-        mu  = perf_train.groupby('season_label')[col].transform('mean')
-        std = perf_train.groupby('season_label')[col].transform('std').replace(0, 1)
-        perf_train[f'{col}_z'] = ((perf_train[col] - mu) / std).round(4)
-        tr_mu  = perf_train[col].mean()
-        tr_std = perf_train[col].std() if perf_train[col].std() > 0 else 1
-        perf_test[f'{col}_z'] = ((perf_test[col] - tr_mu) / tr_std).round(4)
+        mu  = perf_tr_fh.groupby('season_label')[col].transform('mean')
+        std = perf_tr_fh.groupby('season_label')[col].transform('std').replace(0, 1)
+        perf_tr_fh[f'{col}_z'] = ((perf_tr_fh[col] - mu) / std).round(4)
+        tr_mu  = perf_tr_fh[col].mean()
+        tr_std = perf_tr_fh[col].std() if perf_tr_fh[col].std() > 0 else 1
+        perf_te_fh[f'{col}_z'] = ((perf_te_fh[col] - tr_mu) / tr_std).round(4)
 
-    # --- XGBoost ---
-    model_df = (tsi_train
+    clp_tr_fh = cluster_proportions(fh_train, ['team', 'season_label'])
+    clp_te_fh = cluster_proportions(fh_test, ['team'])
+    clp_te_fh['season_label'] = '2025-26'
+
+    # Tam sezon perf (sadece tabloda referans)
+    perf_train = make_perf_features(df_train, ['team', 'season_label'])
+
+    # --- Model verisi: İLK YARI özellikleri → TAM SEZON sıralaması (hedef) ---
+    model_df = (tsi_tr_fh
                 .merge(standings_train, on=['team', 'season_label'])
-                .merge(perf_train, on=['team', 'season_label'])
+                .merge(perf_tr_fh, on=['team', 'season_label'])
+                .merge(clp_tr_fh, on=['team', 'season_label'])
                 .dropna(subset=['TSI']))
-    X_ml = model_df[FEATURES].values
 
-    models, cv_scores = {}, {}
+    # --- İki model: sadece taktik vs taktik+form ---
+    models, cv_scores, cv_taktik = {}, {}, {}
     for target in TARGETS:
         y = model_df[target].values
+        # Karşılaştırma: sadece taktik
+        mt = XGBClassifier(n_estimators=100, max_depth=3,
+                           random_state=RANDOM_STATE, eval_metric='logloss')
+        sct = cross_val_score(mt, model_df[FEAT_TAKTIK].values, y, cv=SKF, scoring='roc_auc')
+        cv_taktik[target] = (sct.mean(), sct.std())
+        # Ana model: taktik + form
         m = XGBClassifier(n_estimators=100, max_depth=3,
                           random_state=RANDOM_STATE, eval_metric='logloss')
-        scores = cross_val_score(m, X_ml, y, cv=SKF, scoring='roc_auc')
-        m.fit(X_ml, y)
+        scores = cross_val_score(m, model_df[FEAT_FULL].values, y, cv=SKF, scoring='roc_auc')
+        m.fit(model_df[FEAT_FULL].values, y)
         models[target] = m
         cv_scores[target] = (scores.mean(), scores.std())
 
-    # --- 2025-26 tahmin ---
-    test_model = (tsi_test.merge(perf_test, on=['team', 'season_label'])
+    # --- 2025-26 tahmin (ilk yarı özellikleri → tam sezon) ---
+    test_model = (tsi_te_fh
+                  .merge(perf_te_fh, on=['team', 'season_label'])
+                  .merge(clp_te_fh, on=['team', 'season_label'])
                   .dropna(subset=['TSI']))
     X_pred = test_model[FEATURES].values
     for target in TARGETS:
@@ -230,9 +288,9 @@ def run_pipeline():
         standings_train=standings_train, standings_test=standings_test,
         profiles=profiles, label_map=label_map,
         model_df=model_df, result_df=result_df,
-        cv_scores=cv_scores, feat_imp=feat_imp,
+        cv_scores=cv_scores, cv_taktik=cv_taktik, feat_imp=feat_imp,
         K_RANGE=K_RANGE, inertias=inertias, silhouettes=silhouettes,
-        perf_train=perf_train,
+        perf_train=perf_train, pca_var=pca_var,
     )
 
 
@@ -256,8 +314,10 @@ with tab1:
     st.header("Proje Özeti")
     st.markdown("""
     Bu çalışma Premier League takımlarının **taktik stillerini** maç bazlı
-    istatistiklerden öğrenir ve bu stillerin **sezon başarısı** ile ilişkisini
-    makine öğrenmesi ile modeller.
+    istatistiklerden öğrenir ve **sezonun ilk yarısındaki** (ilk 19 maç) taktik
+    profilden **sezon sonu başarısını** makine öğrenmesi ile tahmin eder.
+    İlk yarı → sezon sonu ayrımı sayesinde tahmin **gerçek bir öngörüdür**;
+    sonucun hedefe sızması (döngüsellik) önlenir.
     """)
 
     c1, c2, c3, c4 = st.columns(4)
@@ -274,19 +334,20 @@ with tab1:
         1. **Veri Birleştirme** — 6 sezon, takım bazlı maç verisi
         2. **Özellik Vektörü** — şut, isabetli şut, isabet %, atılan/yenilen gol
         3. **K-Means Kümeleme** (k=3) → Agresif / Dengeli / Defansif
-        4. **TSI** — Taktik Stil İndeksi (tutarlılık ölçütü)
-        5. **Performans Özellikleri** — galibiyet oranı, gol farkı (z-score)
-        6. **XGBoost** — Top6 / Top10 / Küme düşme tahmini
+        4. **TSI + Küme Dağılımı** — ilk 19 maçtan taktik profil
+        5. **Form Özellikleri** — ilk yarı galibiyet oranı, gol farkı (z-score)
+        6. **XGBoost** — ilk yarı → tam sezon Top6/Top10/Küme düşme tahmini
         """)
     with col_b:
-        st.subheader("📌 Temel Bulgular")
+        st.subheader("📌 Temel Bulgular (ROC-AUC)")
         cv = D['cv_scores']
-        st.success(f"**Top 6 tahmini** — ROC-AUC: {cv['top6'][0]:.3f}")
-        st.success(f"**Top 10 tahmini** — ROC-AUC: {cv['top10'][0]:.3f}")
-        st.success(f"**Küme düşme** — ROC-AUC: {cv['relegation'][0]:.3f}")
-        st.info("TSI tek başına başarıyı açıklamaz; takım kalitesi "
-                "(galibiyet oranı, gol farkı) gibi değişkenlerle desteklenince "
-                "tahmin gücü belirgin artar.")
+        cvt = D['cv_taktik']
+        st.success(f"**Top 6** — Taktik+Form: {cv['top6'][0]:.3f}  |  Sadece taktik: {cvt['top6'][0]:.3f}")
+        st.success(f"**Top 10** — Taktik+Form: {cv['top10'][0]:.3f}  |  Sadece taktik: {cvt['top10'][0]:.3f}")
+        st.success(f"**Küme düşme** — Taktik+Form: {cv['relegation'][0]:.3f}  |  Sadece taktik: {cvt['relegation'][0]:.3f}")
+        st.info("Taktik stil **tek başına** bile ilk yarıdan sezon sonunu güçlü "
+                "tahmin ediyor; ilk yarı formu eklenince doğruluk daha da artıyor. "
+                "Yani taktik tutarlılık gerekli ama tek başına yeterli değil.")
 
     st.divider()
     st.subheader("Kullanılan Özellik Vektörü")
@@ -339,26 +400,86 @@ with tab2:
     st.pyplot(fig2)
 
     st.divider()
-    st.subheader("Takım Stil Zaman Çizelgesi")
-    teams = sorted(D['df_train']['team'].unique())
-    sel_team = st.selectbox("Takım seç", teams,
-                            index=teams.index('Manchester City') if 'Manchester City' in teams else 0)
-    seasons = sorted(D['df_train'][D['df_train']['team'] == sel_team]['season_label'].unique())
-    sel_season = st.selectbox("Sezon seç", seasons, index=len(seasons) - 1)
+    st.subheader("Taktik Küme Haritası")
+    st.caption("Tüm eğitim maçları 2D PCA uzayında — seçilen takımın maçları öne çıkar.")
 
-    sub = D['df_train'][(D['df_train']['team'] == sel_team) &
-                        (D['df_train']['season_label'] == sel_season)].sort_values('date')
-    if len(sub):
-        fig3, ax = plt.subplots(figsize=(11, 2.5))
-        colors = [CLUSTER_COLORS.get(n, '#999') for n in sub['cluster_name']]
-        ax.scatter(range(len(sub)), sub['cluster_name'], c=colors, s=80, zorder=3)
-        ax.plot(range(len(sub)), sub['cluster_name'], color='lightgray', zorder=1)
-        ax.set_title(f"{sel_team} — {sel_season}  (maç maç taktik kümesi)")
-        ax.set_xlabel("Maç sırası")
-        plt.tight_layout()
-        st.pyplot(fig3)
-        st.caption(f"{len(sub)} maç. Küme dağılımı: " +
-                   ", ".join(f"{k}={v}" for k, v in sub['cluster_name'].value_counts().items()))
+    teams = sorted(D['df_train']['team'].dropna().unique())
+    col_sel, col_sea = st.columns([2, 1])
+    with col_sel:
+        sel_team = st.selectbox("Takım seç", teams,
+                                index=teams.index('Manchester City') if 'Manchester City' in teams else 0)
+    with col_sea:
+        seasons_all = ['Tüm sezonlar'] + sorted(
+            D['df_train'][D['df_train']['team'] == sel_team]['season_label'].unique())
+        sel_season = st.selectbox("Sezon", seasons_all)
+
+    df_plot = D['df_train'].dropna(subset=['pca_x', 'pca_y', 'cluster_name'])
+
+    # --- Arka plan: tüm maçlar (küçük, soluk) ---
+    fig_sc = go.Figure()
+    for cname, col in CLUSTER_COLORS.items():
+        bg = df_plot[df_plot['cluster_name'] == cname]
+        fig_sc.add_trace(go.Scatter(
+            x=bg['pca_x'], y=bg['pca_y'],
+            mode='markers',
+            marker=dict(color=col, size=4, opacity=0.25),
+            name=cname,
+            hoverinfo='skip',
+        ))
+
+    # --- Ön plan: seçilen takım (büyük, opak, hover) ---
+    if sel_season == 'Tüm sezonlar':
+        highlight = df_plot[df_plot['team'] == sel_team]
+    else:
+        highlight = df_plot[(df_plot['team'] == sel_team) &
+                            (df_plot['season_label'] == sel_season)]
+
+    if len(highlight):
+        for cname, col in CLUSTER_COLORS.items():
+            h = highlight[highlight['cluster_name'] == cname]
+            if len(h) == 0:
+                continue
+            hover_text = (
+                h['team'] + '<br>' +
+                h['season_label'].fillna('') + '<br>' +
+                h['date'].astype(str).str[:10] + '<br>' +
+                'vs ' + h['opponent'].fillna('') + '<br>' +
+                'Küme: ' + h['cluster_name']
+            )
+            fig_sc.add_trace(go.Scatter(
+                x=h['pca_x'], y=h['pca_y'],
+                mode='markers',
+                marker=dict(color=col, size=12, opacity=1,
+                            line=dict(color='white', width=1.5)),
+                name=f'{cname} ({sel_team})',
+                hovertext=hover_text,
+                hoverinfo='text',
+                showlegend=True,
+            ))
+
+    pv = D['pca_var']
+    fig_sc.update_layout(
+        title=f"{sel_team} — {sel_season}  |  PCA varyans: {pv[0]*100:.1f}% + {pv[1]*100:.1f}%",
+        xaxis_title=f"PC1 ({pv[0]*100:.1f}%)",
+        yaxis_title=f"PC2 ({pv[1]*100:.1f}%)",
+        height=520,
+        legend=dict(itemsizing='constant'),
+        plot_bgcolor='rgba(0,0,0,0)',
+        paper_bgcolor='rgba(0,0,0,0)',
+        font=dict(color='white'),
+    )
+    st.plotly_chart(fig_sc, use_container_width=True)
+
+    # Küme dağılımı özeti
+    if len(highlight):
+        order_names = ['Agresif', 'Dengeli', 'Defansif']
+        counts = highlight['cluster_name'].value_counts().reindex(order_names, fill_value=0)
+        dominant = counts.idxmax()
+        dsc = counts.max() / counts.sum()
+        col_a, col_b, col_c = st.columns(3)
+        for col, nm in zip([col_a, col_b, col_c], order_names):
+            col.metric(nm, f"{counts[nm]} maç", f"%{counts[nm]/counts.sum()*100:.0f}")
+        st.markdown(f"→ Baskın taktik kimliği: **{dominant}** (%{dsc*100:.0f})")
 
 
 # ======================================================================
@@ -409,13 +530,27 @@ with tab3:
 # ======================================================================
 with tab4:
     st.header("🔮 2025-26 Sezon Tahmini")
+    st.caption("Yöntem: sezonun **ilk 19 maçındaki** taktik profil + form → "
+               "**tam sezon** sıralaması. Tahmin anında sezon sonu bilinmez "
+               "(döngüsellik yok).")
 
     rdf = D['result_df'].copy()
-
-    # Doğruluk skorları
-    st.subheader("Model Doğruluğu (Gerçek vs Tahmin)")
-    cols = st.columns(3)
     labels = {'top6': 'Top 6', 'top10': 'Top 10', 'relegation': 'Küme Düşme'}
+
+    # Model karşılaştırması
+    st.subheader("İki Model Karşılaştırması (5-fold CV ROC-AUC)")
+    comp = pd.DataFrame({
+        'Hedef': [labels[t] for t in TARGETS],
+        'Sadece Taktik': [f"{D['cv_taktik'][t][0]:.3f}" for t in TARGETS],
+        'Taktik + Form': [f"{D['cv_scores'][t][0]:.3f}" for t in TARGETS],
+    })
+    st.dataframe(comp, use_container_width=True, hide_index=True)
+    st.caption("Sadece taktik özelliklerle bile ilk yarıdan sezon sonu güçlü "
+               "tahmin ediliyor; form eklenince doğruluk artıyor.")
+
+    st.divider()
+    st.subheader("Model Doğruluğu (Gerçek vs Tahmin) — Taktik + Form")
+    cols = st.columns(3)
     for col, target in zip(cols, TARGETS):
         acc = (rdf[target] == rdf[f'pred_{target}']).mean()
         cv = D['cv_scores'][target]
@@ -438,18 +573,19 @@ with tab4:
                              format_func=lambda t: labels[t], horizontal=True)
 
     disp = rdf.sort_values('rank')[['team', 'rank', 'total_points', 'TSI',
-                                    'win_rate', 'goal_diff',
+                                    'win_rate', 'pct_Agresif',
                                     f'prob_{target_choice}']].copy()
     disp['Durum'] = rdf.sort_values('rank').apply(
         lambda r: status_icon(r, target_choice), axis=1).values
-    disp.columns = ['Takım', 'Sıra', 'Puan', 'TSI', 'Galibiyet%',
-                    'Gol Farkı', 'Olasılık', 'Durum']
-    disp['Galibiyet%'] = (disp['Galibiyet%'] * 100).round(0).astype(int)
+    disp.columns = ['Takım', 'Sıra', 'Puan (tam sezon)', 'TSI (ilk yarı)',
+                    'Galibiyet% (ilk yarı)', 'Agresif% (ilk yarı)', 'Olasılık', 'Durum']
+    disp['Galibiyet% (ilk yarı)'] = (disp['Galibiyet% (ilk yarı)'] * 100).round(0).astype(int)
+    disp['Agresif% (ilk yarı)'] = (disp['Agresif% (ilk yarı)'] * 100).round(0).astype(int)
 
     def highlight(row):
         if "Yanlış" in row['Durum'] or "Kaçırıldı" in row['Durum']:
-            return ['background-color: #fde0e0'] * len(row)
-        return ['background-color: #e0f5e0'] * len(row)
+            return ['background-color: #fde0e0; color: #111'] * len(row)
+        return ['background-color: #e0f5e0; color: #111'] * len(row)
 
     st.dataframe(disp.style.apply(highlight, axis=1).format({'Olasılık': '{:.0%}'}),
                  use_container_width=True, hide_index=True)
@@ -469,6 +605,7 @@ with tab4:
 
     with col_r:
         st.subheader("Takım Sorgula")
+        st.caption("Olasılıklar ilk 19 maçın profiline göre hesaplanır.")
         team_sel = st.selectbox("Takım", sorted(rdf['team'].unique()))
         trow = rdf[rdf['team'] == team_sel].iloc[0]
         st.metric("Gerçek Sıra", int(trow['rank']))
