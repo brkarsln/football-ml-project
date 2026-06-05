@@ -200,6 +200,11 @@ def run_pipeline():
     standings_train = make_standings(df_train)
     standings_test  = make_standings(df_test)
 
+    # İlk yarı standings (test seti — sıralama değişimi için)
+    fh_test_pts = (fh_test.groupby('team')['points'].sum()
+                   .reset_index().rename(columns={'points': 'fh_points'}))
+    fh_test_pts['fh_rank'] = fh_test_pts['fh_points'].rank(ascending=False, method='min').astype(int)
+
     # --- Performans özellikleri ---
     def make_perf_features(df, group_cols):
         g = df.groupby(group_cols)
@@ -286,6 +291,7 @@ def run_pipeline():
         df_train=df_train, df_test=df_test,
         tsi_train=tsi_train, tsi_test=tsi_test,
         standings_train=standings_train, standings_test=standings_test,
+        fh_test_pts=fh_test_pts,
         profiles=profiles, label_map=label_map,
         model_df=model_df, result_df=result_df,
         cv_scores=cv_scores, cv_taktik=cv_taktik, feat_imp=feat_imp,
@@ -591,6 +597,69 @@ with tab4:
                  use_container_width=True, hide_index=True)
 
     st.divider()
+    # --- İlk yarı vs Sezon sonu sıralama değişimi ---
+    st.subheader("📊 İlk 19 Maç → Sezon Sonu Sıralama Değişimi")
+    st.caption("Model ilk 19 maçın profilini kullanır. Sağ sütun sezon sonu gerçek sıralamayı gösterir.")
+
+    fh_pts  = D['fh_test_pts'].set_index('team')
+    full_st = D['standings_test'].set_index('team')
+    slope_data = fh_pts.join(full_st[['rank', 'total_points']], how='inner')
+    slope_data = slope_data.rename(columns={'rank': 'full_rank', 'total_points': 'full_points'})
+    slope_data = slope_data.sort_values('fh_rank')
+
+    fig_slope = go.Figure()
+    for team, row in slope_data.iterrows():
+        fr, sr = int(row['fh_rank']), int(row['full_rank'])
+        diff = fr - sr  # pozitif = sezon sonu daha iyi (rank küçüldü)
+        if sr >= 18:
+            color = '#e74c3c'   # küme düşme → kırmızı
+        elif sr <= 6:
+            color = '#2ecc71'   # top6 → yeşil
+        elif abs(diff) >= 5:
+            color = '#f39c12'   # büyük değişim → turuncu
+        else:
+            color = '#95a5a6'   # sakin → gri
+
+        fig_slope.add_trace(go.Scatter(
+            x=[0, 1], y=[fr, sr],
+            mode='lines+markers+text',
+            line=dict(color=color, width=2.5),
+            marker=dict(size=8, color=color),
+            text=[f"{team}<br>({fr})", f"{team}<br>({sr})"],
+            textposition=['middle left', 'middle right'],
+            textfont=dict(size=10, color=color),
+            hovertemplate=(
+                f"<b>{team}</b><br>"
+                f"İlk 19 maç sırası: {fr} ({int(row['fh_points'])} puan)<br>"
+                f"Sezon sonu sırası: {sr} ({int(row['full_points'])} puan)<br>"
+                f"Değişim: {'+' if diff>0 else ''}{diff} sıra<extra></extra>"
+            ),
+            showlegend=False,
+        ))
+
+    fig_slope.update_layout(
+        height=620,
+        xaxis=dict(
+            tickvals=[0, 1],
+            ticktext=['İlk 19 Maç', 'Sezon Sonu'],
+            range=[-0.35, 1.35],
+            showgrid=False, zeroline=False,
+        ),
+        yaxis=dict(
+            autorange='reversed',
+            tickvals=list(range(1, 21)),
+            title='Sıralama',
+            showgrid=True, gridcolor='rgba(255,255,255,0.1)',
+        ),
+        plot_bgcolor='rgba(0,0,0,0)',
+        paper_bgcolor='rgba(0,0,0,0)',
+        font=dict(color='white'),
+        title='Yeşil = Top 6  •  Kırmızı = Küme Düşme  •  Turuncu = Büyük sıralama değişimi (≥5)',
+        margin=dict(l=130, r=130),
+    )
+    st.plotly_chart(fig_slope, use_container_width=True)
+
+    st.divider()
     col_l, col_r = st.columns([1, 1])
 
     with col_l:
@@ -608,7 +677,9 @@ with tab4:
         st.caption("Olasılıklar ilk 19 maçın profiline göre hesaplanır.")
         team_sel = st.selectbox("Takım", sorted(rdf['team'].unique()))
         trow = rdf[rdf['team'] == team_sel].iloc[0]
-        st.metric("Gerçek Sıra", int(trow['rank']))
+        fh_row = D['fh_test_pts'][D['fh_test_pts']['team'] == team_sel]
+        st.metric("İlk 19 Maç Sırası", int(fh_row['fh_rank'].values[0]) if len(fh_row) else "—")
+        st.metric("Sezon Sonu Gerçek Sıra", int(trow['rank']))
         st.metric("Top 6 Olasılığı", f"{trow['prob_top6']:.0%}")
         st.metric("Küme Düşme Olasılığı", f"{trow['prob_relegation']:.0%}")
         if trow['prob_relegation'] > 0.5:
